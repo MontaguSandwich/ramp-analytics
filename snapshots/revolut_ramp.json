@@ -32,8 +32,8 @@
           "daily_max": 290000
         },
         "DKK": {
-          "single_tx_max": 90000,
-          "daily_max": 90000
+          "single_tx_max": 89000,
+          "daily_max": 89000
         },
         "HKD": {
           "single_tx_max": 100000,
@@ -79,31 +79,49 @@
       "max_single_trade_usd": 13000
     },
     "provenance": "api",
-    "last_verified": 1796315312966,
+    "last_verified": 1796374820558,
     "evidence_url": "https://ramp.revolut.com/ramp-api/limits",
     "notes": "Daily account limit from /ramp-api/limits — Revolut publishes no separate single-transaction ceiling, so the daily cap is the binding max for one purchase."
   },
   "volume_30d_usd": {
     "value": null,
     "provenance": "unavailable",
-    "last_verified": 1796315312966,
+    "last_verified": 1796374820558,
     "notes": "Revolut does not publish Ramp volume statistics"
   },
   "observed_spread_bps": {
-    "value": 122.1364640497069,
+    "value": 119.24101020131195,
     "provenance": "api",
     "spread_aggregation": "effective_at_size",
     "sample_size": 1,
     "period": "usd_eth_$1k_quote",
-    "last_verified": 1796315312966,
+    "last_verified": 1796374820558,
     "evidence_url": "https://ramp.revolut.com/ramp-api/orders/quote",
     "notes": "All-in cost of a live $1k USD→ETH quote vs Revolut’s own mid: service fee + network fee + rate markup. Venue-quoted (no hostApiKey needed, unlike Ramp Network)."
   },
   "fee_snapshot": {
-    "ts": 1796315312966,
+    "ts": 1796374820558,
     "sample_rows": [
       {
-        "fiat": "NOK",
+        "fiat": "AUD",
+        "asset": "ETH",
+        "payment_method": "revolut_pay",
+        "effective_rate_bps": 118
+      },
+      {
+        "fiat": "USD",
+        "asset": "ETH",
+        "payment_method": "revolut_pay",
+        "effective_rate_bps": 119
+      },
+      {
+        "fiat": "HKD",
+        "asset": "ETH",
+        "payment_method": "revolut_pay",
+        "effective_rate_bps": 119
+      },
+      {
+        "fiat": "GBP",
         "asset": "ETH",
         "payment_method": "revolut_pay",
         "effective_rate_bps": 120
@@ -112,43 +130,25 @@
         "fiat": "CAD",
         "asset": "ETH",
         "payment_method": "revolut_pay",
-        "effective_rate_bps": 122
+        "effective_rate_bps": 121
       },
       {
-        "fiat": "USD",
+        "fiat": "SGD",
         "asset": "ETH",
         "payment_method": "revolut_pay",
         "effective_rate_bps": 122
       },
       {
-        "fiat": "GBP",
+        "fiat": "EUR",
         "asset": "ETH",
         "payment_method": "revolut_pay",
         "effective_rate_bps": 122
       },
       {
-        "fiat": "ZAR",
+        "fiat": "JPY",
         "asset": "ETH",
         "payment_method": "revolut_pay",
-        "effective_rate_bps": 123
-      },
-      {
-        "fiat": "HKD",
-        "asset": "ETH",
-        "payment_method": "revolut_pay",
-        "effective_rate_bps": 123
-      },
-      {
-        "fiat": "AUD",
-        "asset": "ETH",
-        "payment_method": "revolut_pay",
-        "effective_rate_bps": 123
-      },
-      {
-        "fiat": "CHF",
-        "asset": "ETH",
-        "payment_method": "revolut_pay",
-        "effective_rate_bps": 125
+        "effective_rate_bps": 122
       }
     ],
     "provenance": "api"
@@ -156,188 +156,188 @@
   "markets": {
     "value": [
       {
-        "currency": "NOK",
+        "currency": "AUD",
         "platform": "Revolut Pay",
         "direction": "buy",
-        "best_rate": 16143.822757273516,
-        "fx_mid_rate": 15951.675849659901,
-        "spread_bps": 120.45562449020775,
-        "total_liquidity_usd": 13183.025212231494,
-        "deposit_count": 1
-      },
-      {
-        "currency": "CAD",
-        "platform": "Revolut Pay",
-        "direction": "buy",
-        "best_rate": 2335.0622516531134,
-        "fx_mid_rate": 2306.936494233666,
-        "spread_bps": 121.91821270221226,
-        "total_liquidity_usd": 12621.614514856692,
+        "best_rate": 2381.301136375827,
+        "fx_mid_rate": 2353.585601058256,
+        "spread_bps": 117.75877327388828,
+        "total_liquidity_usd": 13153.299735421375,
         "deposit_count": 1
       },
       {
         "currency": "USD",
         "platform": "Revolut Pay",
         "direction": "buy",
-        "best_rate": 1637.3828387083593,
-        "fx_mid_rate": 1617.6257300262362,
-        "spread_bps": 122.1364640497069,
+        "best_rate": 1566.3278114848042,
+        "fx_mid_rate": 1547.870843184556,
+        "spread_bps": 119.24101020131195,
         "total_liquidity_usd": 13000,
-        "deposit_count": 1
-      },
-      {
-        "currency": "GBP",
-        "platform": "Revolut Pay",
-        "direction": "buy",
-        "best_rate": 1262.4741615002492,
-        "fx_mid_rate": 1247.2201727390986,
-        "spread_bps": 122.30389705492284,
-        "total_liquidity_usd": 12969.848992048186,
-        "deposit_count": 1
-      },
-      {
-        "currency": "ZAR",
-        "platform": "Revolut Pay",
-        "direction": "buy",
-        "best_rate": 28521.309386194556,
-        "fx_mid_rate": 28175.410264918857,
-        "spread_bps": 122.7663121932876,
-        "total_liquidity_usd": 13204.915719338358,
         "deposit_count": 1
       },
       {
         "currency": "HKD",
         "platform": "Revolut Pay",
         "direction": "buy",
-        "best_rate": 12828.114156668624,
-        "fx_mid_rate": 12672.103062230439,
-        "spread_bps": 123.11381439374492,
-        "total_liquidity_usd": 12765.250740799414,
+        "best_rate": 12270.230108029295,
+        "fx_mid_rate": 12125.422707362342,
+        "spread_bps": 119.42462061881542,
+        "total_liquidity_usd": 12765.500061657365,
         "deposit_count": 1
       },
       {
-        "currency": "AUD",
+        "currency": "GBP",
         "platform": "Revolut Pay",
         "direction": "buy",
-        "best_rate": 2472.010448083375,
-        "fx_mid_rate": 2441.9419200359257,
-        "spread_bps": 123.13367406792119,
-        "total_liquidity_usd": 13248.683080901757,
+        "best_rate": 1211.1531986769328,
+        "fx_mid_rate": 1196.7858742751214,
+        "spread_bps": 120.04924782817561,
+        "total_liquidity_usd": 12933.565447721234,
         "deposit_count": 1
       },
       {
-        "currency": "CHF",
+        "currency": "CAD",
         "platform": "Revolut Pay",
         "direction": "buy",
-        "best_rate": 1394.7613340142625,
-        "fx_mid_rate": 1377.587865573373,
-        "spread_bps": 124.66332544052827,
-        "total_liquidity_usd": 12916.69553352411,
-        "deposit_count": 1
-      },
-      {
-        "currency": "JPY",
-        "platform": "Revolut Pay",
-        "direction": "buy",
-        "best_rate": 263460.61959554255,
-        "fx_mid_rate": 260216.26260596252,
-        "spread_bps": 124.67925551958636,
-        "total_liquidity_usd": 13054.580059813901,
-        "deposit_count": 1
-      },
-      {
-        "currency": "DKK",
-        "platform": "Revolut Pay",
-        "direction": "buy",
-        "best_rate": 11311.156274533478,
-        "fx_mid_rate": 11171.248880777606,
-        "spread_bps": 125.2388119260428,
-        "total_liquidity_usd": 13032.232766102989,
-        "deposit_count": 1
-      },
-      {
-        "currency": "EUR",
-        "platform": "Revolut Pay",
-        "direction": "buy",
-        "best_rate": 1513.6489241574802,
-        "fx_mid_rate": 1494.8964658891457,
-        "spread_bps": 125.4431908579079,
-        "total_liquidity_usd": 12985.18606689535,
+        "best_rate": 2235.722081554447,
+        "fx_mid_rate": 2209.053161075898,
+        "spread_bps": 120.72557124682248,
+        "total_liquidity_usd": 12612.496461494047,
         "deposit_count": 1
       },
       {
         "currency": "SGD",
         "platform": "Revolut Pay",
         "direction": "buy",
-        "best_rate": 2120.6633048003396,
-        "fx_mid_rate": 2094.3659146766486,
-        "spread_bps": 125.56253871115474,
-        "total_liquidity_usd": 13130.292666499836,
+        "best_rate": 2031.3792212139178,
+        "fx_mid_rate": 2006.9167076644271,
+        "spread_bps": 121.89102545246743,
+        "total_liquidity_usd": 13111.557761039545,
         "deposit_count": 1
       },
       {
-        "currency": "SEK",
+        "currency": "EUR",
         "platform": "Revolut Pay",
         "direction": "buy",
-        "best_rate": 16959.968016711817,
-        "fx_mid_rate": 16749.51150646906,
-        "spread_bps": 125.6493421682614,
-        "total_liquidity_usd": 12555.073311970393,
+        "best_rate": 1449.958386394858,
+        "fx_mid_rate": 1432.4646888584018,
+        "spread_bps": 122.12306294543174,
+        "total_liquidity_usd": 12966.776956308446,
         "deposit_count": 1
       },
       {
-        "currency": "NZD",
+        "currency": "JPY",
         "platform": "Revolut Pay",
         "direction": "buy",
-        "best_rate": 3036.4474097650864,
-        "fx_mid_rate": 2998.7076671764657,
-        "spread_bps": 125.85335677003818,
-        "total_liquidity_usd": 12946.582938237787,
+        "best_rate": 252320.84428037945,
+        "fx_mid_rate": 249272.44395801343,
+        "spread_bps": 122.2919097659858,
+        "total_liquidity_usd": 13040.064593882968,
         "deposit_count": 1
       },
       {
-        "currency": "PLN",
+        "currency": "ZAR",
         "platform": "Revolut Pay",
         "direction": "buy",
-        "best_rate": 6720.926439342164,
-        "fx_mid_rate": 6636.149412485362,
-        "spread_bps": 127.75032867298196,
-        "total_liquidity_usd": 12919.26362147435,
+        "best_rate": 27423.740692939413,
+        "fx_mid_rate": 27089.12510013438,
+        "spread_bps": 123.5239571481661,
+        "total_liquidity_usd": 13142.18501396643,
         "deposit_count": 1
       },
       {
-        "currency": "HUF",
+        "currency": "DKK",
         "platform": "Revolut Pay",
         "direction": "buy",
-        "best_rate": 559503.068437169,
-        "fx_mid_rate": 552395.3931470967,
-        "spread_bps": 128.67006818392258,
-        "total_liquidity_usd": 12884.888795986237,
+        "best_rate": 10837.85694231926,
+        "fx_mid_rate": 10705.198581131845,
+        "spread_bps": 123.91957064788129,
+        "total_liquidity_usd": 12868.561381591884,
         "deposit_count": 1
       },
       {
         "currency": "RON",
         "platform": "Revolut Pay",
         "direction": "buy",
-        "best_rate": 8091.392361928123,
-        "fx_mid_rate": 7988.482905161564,
-        "spread_bps": 128.82227825769866,
-        "total_liquidity_usd": 12959.663048760733,
+        "best_rate": 7757.881505012712,
+        "fx_mid_rate": 7662.270247932189,
+        "spread_bps": 124.78189098893422,
+        "total_liquidity_usd": 12928.770554725063,
+        "deposit_count": 1
+      },
+      {
+        "currency": "NZD",
+        "platform": "Revolut Pay",
+        "direction": "buy",
+        "best_rate": 2916.984794378275,
+        "fx_mid_rate": 2880.8956654642525,
+        "spread_bps": 125.2705168974133,
+        "total_liquidity_usd": 12894.913440207092,
+        "deposit_count": 1
+      },
+      {
+        "currency": "NOK",
+        "platform": "Revolut Pay",
+        "direction": "buy",
+        "best_rate": 15545.83967896614,
+        "fx_mid_rate": 15351.945549142962,
+        "spread_bps": 126.29938609572733,
+        "total_liquidity_usd": 13107.34258207591,
+        "deposit_count": 1
+      },
+      {
+        "currency": "PLN",
+        "platform": "Revolut Pay",
+        "direction": "buy",
+        "best_rate": 6449.006876211185,
+        "fx_mid_rate": 6365.942347602711,
+        "spread_bps": 130.4826906573453,
+        "total_liquidity_usd": 12886.883073905788,
+        "deposit_count": 1
+      },
+      {
+        "currency": "CHF",
+        "platform": "Revolut Pay",
+        "direction": "buy",
+        "best_rate": 1337.8411564733597,
+        "fx_mid_rate": 1320.4979035458039,
+        "spread_bps": 131.3387388271181,
+        "total_liquidity_usd": 12894.060058187377,
+        "deposit_count": 1
+      },
+      {
+        "currency": "SEK",
+        "platform": "Revolut Pay",
+        "direction": "buy",
+        "best_rate": 16347.146199097653,
+        "fx_mid_rate": 16134.754914279216,
+        "spread_bps": 131.63589155635202,
+        "total_liquidity_usd": 12471.414079919508,
         "deposit_count": 1
       },
       {
         "currency": "CZK",
         "platform": "Revolut Pay",
         "direction": "buy",
-        "best_rate": 36847.982084648276,
-        "fx_mid_rate": 36375.63067238648,
-        "spread_bps": 129.85380693904202,
-        "total_liquidity_usd": 12896.311432580085,
+        "best_rate": 35391.14268247053,
+        "fx_mid_rate": 34931.11089231451,
+        "spread_bps": 131.69686803669256,
+        "total_liquidity_usd": 12850.508702896239,
+        "deposit_count": 1
+      },
+      {
+        "currency": "HUF",
+        "platform": "Revolut Pay",
+        "direction": "buy",
+        "best_rate": 536816.9030377952,
+        "fx_mid_rate": 529654.6336593931,
+        "spread_bps": 135.22527555206887,
+        "total_liquidity_usd": 12858.627636196203,
         "deposit_count": 1
       }
     ],
     "provenance": "api",
-    "last_verified": 1796315312966,
+    "last_verified": 1796374820558,
     "evidence_url": "https://ramp.revolut.com/ramp-api/orders/quote",
     "notes": "Live venue quotes: $1k-equivalent ETH purchase per fiat via /ramp-api/orders/quote (key-less). spread_bps = all-in cost vs Revolut’s own published mid."
   },
@@ -348,10 +348,10 @@
         "notional_usd": 1000,
         "payment_method_fee_usd": 0,
         "venue_fee_usd": 9.9,
-        "maker_spread_usd": 1.82627321055123,
-        "withdrawal_fee_usd": 0.34,
-        "total_usd": 12.06627321055123,
-        "total_bps": 120.6627321055123,
+        "maker_spread_usd": 1.863592275458545,
+        "withdrawal_fee_usd": 0.02,
+        "total_usd": 11.783592275458545,
+        "total_bps": 117.83592275458545,
         "assumptions": {
           "market": "USD → ETH (ETHEREUM)",
           "checkout": "Revolut Pay (account balance) — card checkout may price differently",
@@ -365,7 +365,7 @@
       "offramp": null
     },
     "provenance": "api",
-    "last_verified": 1796315312966,
+    "last_verified": 1796374820558,
     "evidence_url": "https://ramp.revolut.com/ramp-api/orders/quote",
     "notes": "Offramp: /orders/quote is buy-only. Ramp sells (ETH/BTC flagged sellActive) have no quotable public endpoint."
   },
