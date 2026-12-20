@@ -5,60 +5,60 @@
       "top_pairs": [
         {
           "pair": "USDT/CNY",
-          "sum_offers_usd": 4465048.050000003,
-          "n_makers": 100
+          "sum_offers_usd": 5714444.380000001,
+          "n_makers": 86
         },
         {
           "pair": "USDT/USD",
-          "sum_offers_usd": 3707008.620000003,
-          "n_makers": 441
-        },
-        {
-          "pair": "USDT/VES",
-          "sum_offers_usd": 3470553.27,
-          "n_makers": 87
+          "sum_offers_usd": 5668973.039999998,
+          "n_makers": 689
         },
         {
           "pair": "USDT/AED",
-          "sum_offers_usd": 3299773.93,
-          "n_makers": 68
+          "sum_offers_usd": 3060544.829999999,
+          "n_makers": 74
         },
         {
           "pair": "USDT/KWD",
-          "sum_offers_usd": 2495704.2100000014,
-          "n_makers": 52
+          "sum_offers_usd": 2635269.7199999993,
+          "n_makers": 57
         },
         {
           "pair": "USDT/SAR",
-          "sum_offers_usd": 1908416.9000000008,
-          "n_makers": 84
+          "sum_offers_usd": 2221541.43,
+          "n_makers": 83
         },
         {
           "pair": "USDT/GEL",
-          "sum_offers_usd": 1632220.26,
-          "n_makers": 54
+          "sum_offers_usd": 1670995.6499999992,
+          "n_makers": 62
         },
         {
           "pair": "USDT/HKD",
-          "sum_offers_usd": 1627322.5500000005,
-          "n_makers": 51
+          "sum_offers_usd": 1411806.1699999995,
+          "n_makers": 44
         },
         {
-          "pair": "USDT/IDR",
-          "sum_offers_usd": 961077.8999999999,
-          "n_makers": 71
+          "pair": "USDT/EUR",
+          "sum_offers_usd": 1090440.2800000005,
+          "n_makers": 168
+        },
+        {
+          "pair": "USDT/VND",
+          "sum_offers_usd": 978454.3800000001,
+          "n_makers": 65
         },
         {
           "pair": "USDT/OMR",
-          "sum_offers_usd": 899928.11,
-          "n_makers": 54
+          "sum_offers_usd": 881607.85,
+          "n_makers": 68
         }
       ],
-      "total_observed_usd": 41340861.310025394,
+      "total_observed_usd": 43941189.20362067,
       "depth_bands_usd": {
-        "pct_0_5": 8159211.302074243,
-        "pct_2": 18995610.04972834,
-        "pct_5": 27259238.32424861
+        "pct_0_5": 9856659.03840883,
+        "pct_2": 21396753.028159276,
+        "pct_5": 31145277.750265636
       },
       "assets_counted": [
         "USDT",
@@ -68,23 +68,23 @@
       "max_single_trade_usd": 227369.31
     },
     "provenance": "api",
-    "last_verified": 1797755629030,
+    "last_verified": 1797778896462,
     "evidence_url": "https://p2p.binance.com/bapi/c2c/v2/friendly/c2c/adv/search",
-    "notes": "Escrowed USDT across 93 fiat markets. Headline = depth priced within ±5% of the FX mid ($27.26M); the full observed book is $41.34M but includes ads priced 30%+ from mid that can never fill. USD/EUR are probed to full book depth; other markets up to 100 ads (5-page adaptive)."
+    "notes": "Escrowed USDT across 93 fiat markets. Headline = depth priced within ±5% of the FX mid ($31.15M); the full observed book is $43.94M but includes ads priced 30%+ from mid that can never fill. USD/EUR are probed to full book depth; other markets up to 100 ads (5-page adaptive)."
   },
   "volume_30d_usd": {
     "value": null,
     "provenance": "unavailable",
-    "last_verified": 1797755629030,
+    "last_verified": 1797778896462,
     "notes": "Binance does not separately disclose P2P volume"
   },
   "observed_spread_bps": {
-    "value": 0,
+    "value": -10.000000000000009,
     "provenance": "api",
     "spread_aggregation": "effective_at_size",
     "sample_size": 1,
     "period": "usd_usdt_$1k_single_match",
-    "last_verified": 1797755629030,
+    "last_verified": 1797778896462,
     "evidence_url": "https://p2p.binance.com/bapi/c2c/v2/friendly/c2c/adv/search"
   },
   "cost_1k": {
@@ -94,17 +94,17 @@
         "notional_usd": 1000,
         "payment_method_fee_usd": 0,
         "venue_fee_usd": 0.07,
-        "maker_spread_usd": 0,
+        "maker_spread_usd": -1.0000000000000009,
         "withdrawal_fee_usd": 0.01,
-        "total_usd": 0.08,
-        "total_bps": 0.8,
+        "total_usd": -0.9200000000000008,
+        "total_bps": -9.200000000000008,
         "assumptions": {
           "market": "USD/USDT",
           "asset_selection": "cheapest qualifying fill across USDT and USDC; USDT won this cycle",
           "match_rule": "best-priced ad accepting a $1000 single tx with ≥$1000 USDT-side capacity",
-          "matched_price": 1,
+          "matched_price": 0.999,
           "fx_mid": 1,
-          "payment_methods": "TBCbank, BankofGeorgia",
+          "payment_methods": "BankofGeorgia",
           "payment_method_fee": "assumed 0 — on P2P the fiat moves bank-to-bank between taker and maker and the venue never touches it. Card/e-wallet rails can carry a third-party fee we cannot observe per-ad.",
           "venue_fee": "flat taker fee per trade order on USDT pairs, 0.06–0.08 USDT depending on market (midpoint assumed) since 2025-09-22 — we assume 0.07 USDT. The per-fiat MAKER fee is not itemized: it is embedded in the quoted price and therefore already inside the maker spread.",
           "venue_fee_source": "https://www.binance.com/en/support/announcement/detail/70c92ace9acb45529cd4541195248c91",
@@ -139,41 +139,41 @@
       }
     },
     "provenance": "api",
-    "last_verified": 1797755629030,
+    "last_verified": 1797778896462,
     "evidence_url": "https://p2p.binance.com/bapi/c2c/v2/friendly/c2c/adv/search",
     "notes": "Spread legs are live $1k single-match quotes vs the CoinGecko FX mid; the optional exit-to-chain line uses Binance’s published withdrawal schedule (hand-checked)."
   },
   "fee_snapshot": {
-    "ts": 1797755629030,
+    "ts": 1797778896462,
     "sample_rows": [
       {
         "fiat": "CNY",
         "asset": "USDT",
-        "payment_method": "BANK",
-        "effective_rate_bps": -104
+        "payment_method": "ALIPAY",
+        "effective_rate_bps": -149
       },
       {
         "fiat": "USD",
         "asset": "USDT",
-        "payment_method": "TBCbank",
-        "effective_rate_bps": 0
+        "payment_method": "BankofGeorgia",
+        "effective_rate_bps": -10
       },
       {
         "fiat": "AED",
         "asset": "USDT",
         "payment_method": "BANK",
-        "effective_rate_bps": 19
+        "effective_rate_bps": 27
       },
       {
         "fiat": "KWD",
         "asset": "USDT",
         "payment_method": "NBK",
-        "effective_rate_bps": 75
+        "effective_rate_bps": 76
       },
       {
         "fiat": "SAR",
         "asset": "USDT",
-        "payment_method": "stcpay",
+        "payment_method": "barq",
         "effective_rate_bps": 53
       }
     ],
@@ -459,7 +459,6 @@
         "BancoFalabella",
         "BancoFamiliarNew",
         "BancoFassil",
-        "BancoFucerep",
         "BancoGNBParaguay",
         "BancoGTContinental",
         "BancoGanadero",
@@ -539,12 +538,12 @@
         "BankofKhartoum",
         "BankofTajikistan",
         "BanktransferTurkey",
+        "Banktransferperu",
         "Banorte",
         "BanpaisHonduras",
         "Banplus",
         "BanqueMisr",
         "BanqueZitouna",
-        "BanquedeTunisie",
         "BanqueduCaire",
         "Banreservas",
         "Banrural",
@@ -609,6 +608,7 @@
         "DAYHANBANK",
         "DCbank",
         "DEMIRBANK",
+        "DSKBank",
         "DanamonBank",
         "Dashen",
         "Daviplata",
@@ -731,7 +731,6 @@
         "KuaraPanama",
         "KuveytTurk",
         "KuwaitInternational",
-        "Kyash",
         "LIBERTYBANK",
         "LINEPay",
         "LUMICASH",
@@ -769,7 +768,6 @@
         "MoneyGram",
         "Monobank",
         "Monobankiban",
-        "Monpay",
         "Mony",
         "Monzo",
         "MoovMoney",
@@ -793,6 +791,7 @@
         "NaranjaX",
         "NassPay",
         "Natcash",
+        "NationalBankAbuDhabi",
         "NationalBankOman",
         "NayaPay",
         "Nedbank",
@@ -954,7 +953,6 @@
         "TradeandDeveloBank",
         "TransBank",
         "TransferenciaACH",
-        "Trubit",
         "TrueMoney",
         "TrueMoneyCambodia",
         "TunisianBanking",
@@ -1029,6 +1027,7 @@
         "aibaridbank",
         "airtelmoney",
         "alBaraka",
+        "alahlikuwait",
         "albasiri",
         "alinmapay",
         "alkuraimibanksouth",
@@ -1050,6 +1049,7 @@
         "bancogalicia",
         "bankcommercedev",
         "bankmillieafg",
+        "banknxt",
         "banxyLaBanqueMobile",
         "barq",
         "bcash",
@@ -1059,6 +1059,7 @@
         "cihmorocco",
         "crdb",
         "dzmob",
+        "faisalegypt",
         "falabellachile",
         "fawran",
         "fawry",
@@ -1072,6 +1073,7 @@
         "islamicbankafg",
         "izi",
         "izibank",
+        "klivvr",
         "krombank",
         "m10",
         "maiwandbank",
@@ -1081,7 +1083,6 @@
         "mycashi",
         "myfawry",
         "nationalbankofiraq",
-        "nationalunion",
         "newkabulbank",
         "nmb",
         "northafricabank",
@@ -1095,6 +1096,7 @@
         "personalpay",
         "qaheracash",
         "sahambank",
+        "sharqyemenibank",
         "shillingewallet",
         "shumulcash",
         "simple",
@@ -1114,7 +1116,6 @@
         "wamd",
         "warbabank",
         "wepay",
-        "wimpaybea",
         "yaqeenbank"
       ],
       "payment_methods_by_fiat": {
@@ -1132,8 +1133,6 @@
           "CashDeposit",
           "CashPack",
           "EmiratesNBD",
-          "EtisalatCash",
-          "Mobiletopup",
           "Pyypl",
           "SWIFT",
           "SkrillMoneybookers",
@@ -1183,7 +1182,6 @@
           "BancoDelSol",
           "BankArgentina",
           "Beloapp",
-          "Blu",
           "Fiwind",
           "Global66",
           "LemonCash",
@@ -1194,9 +1192,9 @@
           "Reba",
           "SantanderArgentina",
           "SpecificBank",
-          "Trubit",
           "UalaNew",
           "UalaNewest",
+          "WesternUnion",
           "bancogalicia",
           "bnaplus",
           "personalpay"
@@ -1366,7 +1364,9 @@
           "ScotiabankColpatria",
           "TransBank",
           "UalaColombia",
-          "UalaNewest"
+          "UalaNew",
+          "UalaNewest",
+          "WesternUnion"
         ],
         "CRC": [
           "BACCredomatic",
@@ -1399,7 +1399,8 @@
           "BancoSantaCruz",
           "Banreservas",
           "QikBancoDigital",
-          "SpecificBank"
+          "SpecificBank",
+          "WesternUnion"
         ],
         "DZD": [
           "AlgeriaPosteCCP",
@@ -1416,10 +1417,10 @@
           "banxyLaBanqueMobile",
           "dzmob",
           "gosuperwallet",
-          "sofizpay",
-          "wimpaybea"
+          "sofizpay"
         ],
         "EGP": [
+          "ADCB",
           "ADIB",
           "ALMASHREQBank",
           "Ahlibank",
@@ -1437,21 +1438,27 @@
           "InstaPay",
           "NBE",
           "NBK",
+          "NationalBankAbuDhabi",
           "OrangeCash",
           "QatarNationalBank",
           "SpecificBank",
           "Vodafonecash",
           "WesternUnion",
           "alBaraka",
+          "alahlikuwait",
           "axis",
+          "banknxt",
+          "faisalegypt",
           "housingdevbank",
+          "klivvr",
           "myfawry",
           "qaheracash",
           "telda",
           "wepay"
         ],
         "ERN": [
-          "BANK"
+          "BANK",
+          "MoMoNew"
         ],
         "ETB": [
           "Abyssinia",
@@ -1545,6 +1552,7 @@
           "FasterPayments",
           "GPay",
           "HSBCuruguay",
+          "ING",
           "KaspiBank",
           "LIBERTYBANK",
           "LloydsBank",
@@ -1731,6 +1739,7 @@
           "AlRafidainQiServices",
           "AltaifIslamicBank",
           "BANK",
+          "Blu",
           "FastPay",
           "FirstIraqiBank",
           "NEOPayIraq",
@@ -1765,12 +1774,12 @@
           "ZAINCASH",
           "ZainCashBusiness",
           "housingbank",
+          "stcpay",
           "uwallet"
         ],
         "JPY": [
           "ALIPAY",
           "BANK",
-          "Kyash",
           "LINEPay",
           "PayPay",
           "SpecificBank",
@@ -1839,7 +1848,6 @@
         ],
         "KZT": [
           "AltynBank",
-          "Apelsin",
           "BANK",
           "BankRBK",
           "BankofTajikistan",
@@ -1892,7 +1900,6 @@
           "alwahabank",
           "bankcommercedev",
           "mobimail",
-          "nationalunion",
           "northafricabank",
           "nuranmobile",
           "wahdabank",
@@ -1955,7 +1962,6 @@
           "BANK",
           "GolomtBank",
           "KhanBank",
-          "Monpay",
           "SocialPay",
           "StateBank",
           "TradeandDeveloBank",
@@ -1986,7 +1992,8 @@
           "STP",
           "SantanderMexico",
           "SpecificBank",
-          "TransBank"
+          "TransBank",
+          "WesternUnion"
         ],
         "MZN": [
           "BCIbank",
@@ -2012,6 +2019,7 @@
           "CitiHandlowy",
           "CreditAgricole",
           "ING",
+          "NestBank",
           "Vipps",
           "ZEN"
         ],
@@ -2067,6 +2075,7 @@
           "Towerbank",
           "TransferenciaACH",
           "WallyTech",
+          "WesternUnion",
           "YappyPanama",
           "Zinli"
         ],
@@ -2076,6 +2085,7 @@
           "BBVAPeru",
           "BanBif",
           "BancoDeCredito",
+          "Banktransferperu",
           "CreditBankofPeru",
           "Global66",
           "Interbank",
@@ -2094,6 +2104,7 @@
           "CIMBPHP",
           "ChinaBank",
           "Coinsph",
+          "DigitaleRupee",
           "Gcash",
           "GoTymeBank",
           "KomoBank",
@@ -2184,6 +2195,7 @@
           "QIB",
           "QIIB",
           "QatarNationalBank",
+          "Raast",
           "SkrillMoneybookers",
           "SpecificBank",
           "alrayanbank",
@@ -2194,6 +2206,8 @@
           "BANKTRANSFERRON",
           "BCRBank",
           "BRDBank",
+          "BankPekao",
+          "BankPocztowy",
           "BankTransilvania",
           "Blik",
           "CEC",
@@ -2309,6 +2323,7 @@
           "BankofTajikistan",
           "DCbank",
           "Dorobank",
+          "HalykBank",
           "Kortimilli",
           "MicrofinanceBank",
           "Orienbank",
@@ -2327,7 +2342,6 @@
           "AttijariBank",
           "BANK",
           "BanqueZitouna",
-          "BanquedeTunisie",
           "Flouci",
           "Postepay",
           "SkrillMoneybookers",
@@ -2468,6 +2482,7 @@
           "BCRBank",
           "BDO",
           "Bakong",
+          "BanBif",
           "BancoAgricolaSV",
           "BancoAliado",
           "BancoBACCredomaticSV",
@@ -2514,6 +2529,7 @@
           "CashPack",
           "Ceskasporitelna",
           "CreditBankofPeru",
+          "DSKBank",
           "DenizBank",
           "Deuna",
           "DolarApp",
@@ -2623,7 +2639,6 @@
         ],
         "UYU": [
           "BBVAUruguay",
-          "BancoFucerep",
           "BankRepublicUruguay",
           "CashDeposit",
           "HSBCuruguay",
@@ -2709,6 +2724,7 @@
           "Jaib",
           "Jawali",
           "ONECash",
+          "SpecificBank",
           "adenislamicbank",
           "albasiri",
           "alkuraimibanksouth",
@@ -2716,6 +2732,7 @@
           "aqib",
           "bcash",
           "floosak",
+          "sharqyemenibank",
           "shillingewallet",
           "shumulcash",
           "tamkeenbank",
@@ -2746,7 +2763,7 @@
       }
     },
     "provenance": "api",
-    "last_verified": 1797755629030,
+    "last_verified": 1797778896462,
     "evidence_url": "https://www.binance.com/bapi/c2c/v1/public/c2c/agent/trade-methods"
   },
   "markets": {
@@ -2756,36 +2773,36 @@
         "asset": "USDT",
         "platform": "binance_p2p",
         "direction": "buy",
-        "best_rate": 6.63,
+        "best_rate": 6.6,
         "fx_mid_rate": 6.7,
-        "spread_bps": -104.47761194029893,
-        "total_liquidity_usd": 4465048.050000003,
-        "deposit_count": 1736,
-        "n_makers": 100
+        "spread_bps": -149.2537313432844,
+        "total_liquidity_usd": 5714444.380000001,
+        "deposit_count": 1441,
+        "n_makers": 86
       },
       {
         "currency": "USD",
         "asset": "USDT",
         "platform": "binance_p2p",
         "direction": "buy",
-        "best_rate": 1,
+        "best_rate": 0.999,
         "fx_mid_rate": 1,
-        "spread_bps": 0,
-        "total_liquidity_usd": 3707008.620000003,
-        "deposit_count": 648,
-        "n_makers": 441
+        "spread_bps": -10.000000000000009,
+        "total_liquidity_usd": 5668973.039999998,
+        "deposit_count": 1050,
+        "n_makers": 689
       },
       {
         "currency": "AED",
         "asset": "USDT",
         "platform": "binance_p2p",
         "direction": "buy",
-        "best_rate": 3.677,
+        "best_rate": 3.68,
         "fx_mid_rate": 3.67,
-        "spread_bps": 19.073569482289148,
-        "total_liquidity_usd": 3299773.93,
-        "deposit_count": 124,
-        "n_makers": 68
+        "spread_bps": 27.247956403270383,
+        "total_liquidity_usd": 3060544.829999999,
+        "deposit_count": 151,
+        "n_makers": 74
       },
       {
         "currency": "KWD",
@@ -2793,11 +2810,11 @@
         "platform": "binance_p2p",
         "direction": "buy",
         "best_rate": 0.316,
-        "fx_mid_rate": 0.313638,
-        "spread_bps": 75.30975200709196,
-        "total_liquidity_usd": 2495704.2100000014,
-        "deposit_count": 81,
-        "n_makers": 52
+        "fx_mid_rate": 0.313628,
+        "spread_bps": 75.6310023339748,
+        "total_liquidity_usd": 2635269.7199999993,
+        "deposit_count": 93,
+        "n_makers": 57
       },
       {
         "currency": "SAR",
@@ -2807,9 +2824,9 @@
         "best_rate": 3.77,
         "fx_mid_rate": 3.75,
         "spread_bps": 53.333333333333385,
-        "total_liquidity_usd": 1908416.9000000008,
-        "deposit_count": 346,
-        "n_makers": 84
+        "total_liquidity_usd": 2221541.43,
+        "deposit_count": 429,
+        "n_makers": 83
       },
       {
         "currency": "GEL",
@@ -2819,9 +2836,9 @@
         "best_rate": 2.58,
         "fx_mid_rate": 2.58,
         "spread_bps": 0,
-        "total_liquidity_usd": 1632220.26,
-        "deposit_count": 73,
-        "n_makers": 54
+        "total_liquidity_usd": 1670995.6499999992,
+        "deposit_count": 80,
+        "n_makers": 62
       },
       {
         "currency": "HKD",
@@ -2831,93 +2848,93 @@
         "best_rate": 7.9,
         "fx_mid_rate": 7.83,
         "spread_bps": 89.39974457215872,
-        "total_liquidity_usd": 1627322.5500000005,
-        "deposit_count": 174,
-        "n_makers": 51
-      },
-      {
-        "currency": "IDR",
-        "asset": "USDT",
-        "platform": "binance_p2p",
-        "direction": "buy",
-        "best_rate": 18497,
-        "fx_mid_rate": 18416.2,
-        "spread_bps": 43.874414917300676,
-        "total_liquidity_usd": 961077.8999999999,
-        "deposit_count": 249,
-        "n_makers": 71
+        "total_liquidity_usd": 1411806.1699999995,
+        "deposit_count": 141,
+        "n_makers": 44
       },
       {
         "currency": "EUR",
         "asset": "USDT",
         "platform": "binance_p2p",
         "direction": "buy",
-        "best_rate": 0.93,
-        "fx_mid_rate": 0.936846,
-        "spread_bps": -73.07497710402679,
-        "total_liquidity_usd": 886961.1400000002,
-        "deposit_count": 136,
-        "n_makers": 113
+        "best_rate": 0.938,
+        "fx_mid_rate": 0.936816,
+        "spread_bps": 12.638554422639695,
+        "total_liquidity_usd": 1090440.2800000005,
+        "deposit_count": 204,
+        "n_makers": 168
       },
       {
         "currency": "VND",
         "asset": "USDT",
         "platform": "binance_p2p",
         "direction": "buy",
-        "best_rate": 26097,
+        "best_rate": 25965,
         "fx_mid_rate": 26031,
-        "spread_bps": 25.35438515615996,
-        "total_liquidity_usd": 779329.1299999999,
-        "deposit_count": 344,
-        "n_makers": 67
+        "spread_bps": -25.35438515615996,
+        "total_liquidity_usd": 978454.3800000001,
+        "deposit_count": 312,
+        "n_makers": 65
       },
       {
-        "currency": "VND",
-        "asset": "USDC",
+        "currency": "IDR",
+        "asset": "USDT",
         "platform": "binance_p2p",
-        "direction": "sell",
-        "best_rate": 26258,
-        "fx_mid_rate": 26039,
-        "spread_bps": -84.10461231230077,
-        "total_liquidity_usd": 104135549.625418,
-        "deposit_count": 99,
-        "n_makers": 57
+        "direction": "buy",
+        "best_rate": 18522,
+        "fx_mid_rate": 18415.63,
+        "spread_bps": 57.76071739060732,
+        "total_liquidity_usd": 774015.2699999997,
+        "deposit_count": 242,
+        "n_makers": 69
       },
       {
         "currency": "VND",
         "asset": "USDT",
         "platform": "binance_p2p",
         "direction": "sell",
-        "best_rate": 26715,
+        "best_rate": 26635,
         "fx_mid_rate": 26031,
-        "spread_bps": -262.76362798202143,
-        "total_liquidity_usd": 99889749.86,
-        "deposit_count": 691,
-        "n_makers": 58
+        "spread_bps": -232.03103991394875,
+        "total_liquidity_usd": 111336971.27000004,
+        "deposit_count": 667,
+        "n_makers": 51
+      },
+      {
+        "currency": "AED",
+        "asset": "USDC",
+        "platform": "binance_p2p",
+        "direction": "sell",
+        "best_rate": 3.665,
+        "fx_mid_rate": 3.67,
+        "spread_bps": 13.623978201634586,
+        "total_liquidity_usd": 107209201.97819099,
+        "deposit_count": 101,
+        "n_makers": 59
       },
       {
         "currency": "HKD",
         "asset": "USDT",
         "platform": "binance_p2p",
         "direction": "sell",
-        "best_rate": 7.91,
+        "best_rate": 7.9,
         "fx_mid_rate": 7.83,
-        "spread_bps": -102.17113665389537,
-        "total_liquidity_usd": 87965757.50999998,
-        "deposit_count": 157,
-        "n_makers": 46
+        "spread_bps": -89.39974457215872,
+        "total_liquidity_usd": 92788494.09999995,
+        "deposit_count": 130,
+        "n_makers": 45
       },
       {
-        "currency": "PHP",
-        "asset": "USDT",
+        "currency": "VND",
+        "asset": "USDC",
         "platform": "binance_p2p",
         "direction": "sell",
-        "best_rate": 63.93,
-        "fx_mid_rate": 64.14,
-        "spread_bps": 32.74087932647347,
-        "total_liquidity_usd": 69454947.51000002,
-        "deposit_count": 164,
-        "n_makers": 60
+        "best_rate": 26311,
+        "fx_mid_rate": 26036,
+        "spread_bps": -105.62298356122292,
+        "total_liquidity_usd": 87081859.11765552,
+        "deposit_count": 86,
+        "n_makers": 51
       },
       {
         "currency": "CNY",
@@ -2927,45 +2944,21 @@
         "best_rate": 6.64,
         "fx_mid_rate": 6.7,
         "spread_bps": 89.55223880597089,
-        "total_liquidity_usd": 65889976.343069695,
-        "deposit_count": 399,
-        "n_makers": 72
+        "total_liquidity_usd": 68096473.53571196,
+        "deposit_count": 327,
+        "n_makers": 69
       },
       {
-        "currency": "KWD",
+        "currency": "PHP",
         "asset": "USDT",
         "platform": "binance_p2p",
         "direction": "sell",
-        "best_rate": 0.412,
-        "fx_mid_rate": 0.313638,
-        "spread_bps": -3136.1633475535496,
-        "total_liquidity_usd": 64640187.36000001,
-        "deposit_count": 221,
-        "n_makers": 84
-      },
-      {
-        "currency": "USD",
-        "asset": "USDC",
-        "platform": "binance_p2p",
-        "direction": "sell",
-        "best_rate": 1.04,
-        "fx_mid_rate": 1,
-        "spread_bps": -400.00000000000034,
-        "total_liquidity_usd": 58697663.02009117,
-        "deposit_count": 260,
-        "n_makers": 89
-      },
-      {
-        "currency": "GEL",
-        "asset": "USDT",
-        "platform": "binance_p2p",
-        "direction": "sell",
-        "best_rate": 2.58,
-        "fx_mid_rate": 2.58,
-        "spread_bps": 0,
-        "total_liquidity_usd": 58149788.60999999,
-        "deposit_count": 98,
-        "n_makers": 68
+        "best_rate": 64.07,
+        "fx_mid_rate": 64.14,
+        "spread_bps": 10.91362644215893,
+        "total_liquidity_usd": 63208306.23999999,
+        "deposit_count": 180,
+        "n_makers": 58
       },
       {
         "currency": "SAR",
@@ -2975,25 +2968,49 @@
         "best_rate": 3.78,
         "fx_mid_rate": 3.75,
         "spread_bps": -79.99999999999947,
-        "total_liquidity_usd": 52194419.690652914,
-        "deposit_count": 68,
+        "total_liquidity_usd": 62641614.25317064,
+        "deposit_count": 72,
         "n_makers": 46
+      },
+      {
+        "currency": "GEL",
+        "asset": "USDT",
+        "platform": "binance_p2p",
+        "direction": "sell",
+        "best_rate": 2.58,
+        "fx_mid_rate": 2.58,
+        "spread_bps": 0,
+        "total_liquidity_usd": 62209611.64999998,
+        "deposit_count": 115,
+        "n_makers": 71
+      },
+      {
+        "currency": "EUR",
+        "asset": "USDC",
+        "platform": "binance_p2p",
+        "direction": "sell",
+        "best_rate": 1.024,
+        "fx_mid_rate": 0.937026,
+        "spread_bps": -928.1919605219065,
+        "total_liquidity_usd": 53853327.29250239,
+        "deposit_count": 280,
+        "n_makers": 64
       },
       {
         "currency": "PHP",
         "asset": "USDC",
         "platform": "binance_p2p",
         "direction": "sell",
-        "best_rate": 63.72,
-        "fx_mid_rate": 64.16,
-        "spread_bps": 68.57855361595975,
-        "total_liquidity_usd": 48387920.74463071,
-        "deposit_count": 51,
-        "n_makers": 24
+        "best_rate": 63.9,
+        "fx_mid_rate": 64.15,
+        "spread_bps": 38.97116134060906,
+        "total_liquidity_usd": 52734336.42664739,
+        "deposit_count": 62,
+        "n_makers": 26
       }
     ],
     "provenance": "api",
-    "last_verified": 1797755629030,
+    "last_verified": 1797778896462,
     "evidence_url": "https://p2p.binance.com/bapi/c2c/v2/friendly/c2c/adv/search",
     "notes": "Top 10 deepest markets (by USDT depth in top-20 ad slice), filtered to those with FX mids available."
   },
@@ -3003,599 +3020,669 @@
         {
           "key": "VND",
           "label": "VND",
-          "liquidity_usd": 205110911.3868912,
-          "share_pct": 10.353020948091713,
-          "buy_liquidity_usd": 1085611.90147317,
-          "sell_liquidity_usd": 204025299.48541802,
-          "ad_count": 387,
-          "n_makers": 80
+          "liquidity_usd": 199707218.51596084,
+          "share_pct": 8.284999994596568,
+          "buy_liquidity_usd": 1288388.1283052901,
+          "sell_liquidity_usd": 198418830.38765556,
+          "ad_count": 352,
+          "n_makers": 77
+        },
+        {
+          "key": "AED",
+          "label": "AED",
+          "liquidity_usd": 162705227.5123094,
+          "share_pct": 6.749945340371269,
+          "buy_liquidity_usd": 3265821.0741184093,
+          "sell_liquidity_usd": 159439406.438191,
+          "ad_count": 169,
+          "n_makers": 75
         },
         {
           "key": "HKD",
           "label": "HKD",
-          "liquidity_usd": 128486972.95332865,
-          "share_pct": 6.485409837770926,
-          "buy_liquidity_usd": 1698706.7438033905,
-          "sell_liquidity_usd": 126788266.20952526,
-          "ad_count": 203,
-          "n_makers": 59
+          "liquidity_usd": 120614188.1829964,
+          "share_pct": 5.003767795026048,
+          "buy_liquidity_usd": 1451990.7223392995,
+          "sell_liquidity_usd": 119162197.4606571,
+          "ad_count": 162,
+          "n_makers": 50
         },
         {
           "key": "PHP",
           "label": "PHP",
-          "liquidity_usd": 118400563.39470279,
-          "share_pct": 5.976295969837716,
-          "buy_liquidity_usd": 557695.1400720701,
-          "sell_liquidity_usd": 117842868.25463073,
-          "ad_count": 202,
-          "n_makers": 80
+          "liquidity_usd": 116566573.92872731,
+          "share_pct": 4.83584955789899,
+          "buy_liquidity_usd": 623931.26207994,
+          "sell_liquidity_usd": 115942642.66664737,
+          "ad_count": 175,
+          "n_makers": 67
         },
         {
           "key": "GEL",
           "label": "GEL",
-          "liquidity_usd": 93828310.5311203,
-          "share_pct": 4.736005792594932,
-          "buy_liquidity_usd": 1634799.30020446,
-          "sell_liquidity_usd": 92193511.23091584,
-          "ad_count": 77,
-          "n_makers": 54
+          "liquidity_usd": 104568311.75476055,
+          "share_pct": 4.338092877969375,
+          "buy_liquidity_usd": 1673574.6902044592,
+          "sell_liquidity_usd": 102894737.06455609,
+          "ad_count": 84,
+          "n_makers": 62
         },
         {
           "key": "CNY",
           "label": "CNY",
-          "liquidity_usd": 80330051.47626218,
-          "share_pct": 4.054678027958779,
-          "buy_liquidity_usd": 4811094.4931924725,
-          "sell_liquidity_usd": 75518956.9830697,
-          "ad_count": 1854,
-          "n_makers": 166
-        },
-        {
-          "key": "KWD",
-          "label": "KWD",
-          "liquidity_usd": 78389528.20603327,
-          "share_pct": 3.956729664650872,
-          "buy_liquidity_usd": 2496004.6500000013,
-          "sell_liquidity_usd": 75893523.55603327,
-          "ad_count": 84,
-          "n_makers": 52
+          "liquidity_usd": 85344543.35225676,
+          "share_pct": 3.54058078854963,
+          "buy_liquidity_usd": 6044979.206544801,
+          "sell_liquidity_usd": 79299564.14571196,
+          "ad_count": 1540,
+          "n_makers": 146
         },
         {
           "key": "SAR",
           "label": "SAR",
-          "liquidity_usd": 68601544.30501181,
-          "share_pct": 3.462678901180196,
-          "buy_liquidity_usd": 1985823.9443588909,
-          "sell_liquidity_usd": 66615720.360652916,
-          "ad_count": 360,
+          "liquidity_usd": 78696011.17591336,
+          "share_pct": 3.264761569522863,
+          "buy_liquidity_usd": 2297937.31274273,
+          "sell_liquidity_usd": 76398073.86317064,
+          "ad_count": 443,
           "n_makers": 90
+        },
+        {
+          "key": "KZT",
+          "label": "KZT",
+          "liquidity_usd": 73058668.88678247,
+          "share_pct": 3.0308923023924126,
+          "buy_liquidity_usd": 338056.4525166399,
+          "sell_liquidity_usd": 72720612.43426582,
+          "ad_count": 180,
+          "n_makers": 85
+        },
+        {
+          "key": "KWD",
+          "label": "KWD",
+          "liquidity_usd": 72475475.10603328,
+          "share_pct": 3.0066980819417903,
+          "buy_liquidity_usd": 2635570.159999999,
+          "sell_liquidity_usd": 69839904.94603328,
+          "ad_count": 96,
+          "n_makers": 57
         },
         {
           "key": "EUR",
           "label": "EUR",
-          "liquidity_usd": 67868172.51505496,
-          "share_pct": 3.4256617895461825,
-          "buy_liquidity_usd": 1007158.8616655403,
-          "sell_liquidity_usd": 66861013.65338942,
-          "ad_count": 157,
-          "n_makers": 114
-        },
-        {
-          "key": "USD",
-          "label": "USD",
-          "liquidity_usd": 64639034.76812845,
-          "share_pct": 3.262670310876655,
-          "buy_liquidity_usd": 3794620.168037283,
-          "sell_liquidity_usd": 60844414.60009117,
-          "ad_count": 694,
-          "n_makers": 445
+          "liquidity_usd": 71344607.9492864,
+          "share_pct": 2.959783231005701,
+          "buy_liquidity_usd": 1234239.6167840005,
+          "sell_liquidity_usd": 70110368.3325024,
+          "ad_count": 240,
+          "n_makers": 169
         },
         {
           "key": "IDR",
           "label": "IDR",
-          "liquidity_usd": 61683870.106713966,
-          "share_pct": 3.1135076874071763,
-          "buy_liquidity_usd": 1220191.6657328699,
-          "sell_liquidity_usd": 60463678.4409811,
-          "ad_count": 270,
-          "n_makers": 77
-        },
-        {
-          "key": "BHD",
-          "label": "BHD",
-          "liquidity_usd": 54736484.367231,
-          "share_pct": 2.7628367766838102,
-          "buy_liquidity_usd": 72975.06,
-          "sell_liquidity_usd": 54663509.307230994,
-          "ad_count": 21,
-          "n_makers": 20
-        },
-        {
-          "key": "TRY",
-          "label": "TRY",
-          "liquidity_usd": 50311654.740972854,
-          "share_pct": 2.5394924723626353,
-          "buy_liquidity_usd": 230413.79266320984,
-          "sell_liquidity_usd": 50081240.948309645,
-          "ad_count": 156,
-          "n_makers": 100
-        },
-        {
-          "key": "KHR",
-          "label": "KHR",
-          "liquidity_usd": 47323851.61195954,
-          "share_pct": 2.38868241465146,
-          "buy_liquidity_usd": 311000.0399999999,
-          "sell_liquidity_usd": 47012851.57195954,
-          "ad_count": 35,
-          "n_makers": 22
-        },
-        {
-          "key": "OMR",
-          "label": "OMR",
-          "liquidity_usd": 45459497.76091675,
-          "share_pct": 2.2945787204891657,
-          "buy_liquidity_usd": 900228.54,
-          "sell_liquidity_usd": 44559269.22091675,
-          "ad_count": 65,
-          "n_makers": 54
-        },
-        {
-          "key": "XAF",
-          "label": "XAF",
-          "liquidity_usd": 41205331.40472716,
-          "share_pct": 2.0798486844101944,
-          "buy_liquidity_usd": 458.80434774,
-          "sell_liquidity_usd": 41204872.60037942,
-          "ad_count": 2,
-          "n_makers": 2
+          "liquidity_usd": 70374231.9453698,
+          "share_pct": 2.9195264729027723,
+          "buy_liquidity_usd": 1037812.4457287797,
+          "sell_liquidity_usd": 69336419.49964102,
+          "ad_count": 267,
+          "n_makers": 78
         },
         {
           "key": "GBP",
           "label": "GBP",
-          "liquidity_usd": 40954409.99078036,
-          "share_pct": 2.067183367692763,
-          "buy_liquidity_usd": 413153.0915914598,
-          "sell_liquidity_usd": 40541256.8991889,
-          "ad_count": 51,
-          "n_makers": 31
+          "liquidity_usd": 66007832.881120846,
+          "share_pct": 2.738383214824608,
+          "buy_liquidity_usd": 548131.1813395799,
+          "sell_liquidity_usd": 65459701.69978127,
+          "ad_count": 50,
+          "n_makers": 33
         },
         {
-          "key": "AMD",
-          "label": "AMD",
-          "liquidity_usd": 40214024.12178375,
-          "share_pct": 2.029812218788186,
-          "buy_liquidity_usd": 207082.80493930005,
-          "sell_liquidity_usd": 40006941.31684445,
-          "ad_count": 69,
-          "n_makers": 48
-        },
-        {
-          "key": "MWK",
-          "label": "MWK",
-          "liquidity_usd": 36632809.75999998,
-          "share_pct": 1.8490495911129632,
-          "buy_liquidity_usd": 0,
-          "sell_liquidity_usd": 36632809.75999998,
-          "ad_count": 0,
-          "n_makers": 0
-        },
-        {
-          "key": "UAH",
-          "label": "UAH",
-          "liquidity_usd": 35920391.52738725,
-          "share_pct": 1.8130901151583674,
-          "buy_liquidity_usd": 108925.72833685,
-          "sell_liquidity_usd": 35811465.7990504,
-          "ad_count": 432,
-          "n_makers": 121
+          "key": "TRY",
+          "label": "TRY",
+          "liquidity_usd": 60903287.77421075,
+          "share_pct": 2.526617428402681,
+          "buy_liquidity_usd": 224331.90968758,
+          "sell_liquidity_usd": 60678955.86452317,
+          "ad_count": 192,
+          "n_makers": 102
         },
         {
           "key": "TJS",
           "label": "TJS",
-          "liquidity_usd": 31462915.068640713,
-          "share_pct": 1.5880979543757505,
-          "buy_liquidity_usd": 101297.80155537,
-          "sell_liquidity_usd": 31361617.267085344,
-          "ad_count": 52,
-          "n_makers": 43
+          "liquidity_usd": 57338569.859989144,
+          "share_pct": 2.378732499056955,
+          "buy_liquidity_usd": 144575.36155537,
+          "sell_liquidity_usd": 57193994.498433776,
+          "ad_count": 55,
+          "n_makers": 44
+        },
+        {
+          "key": "USD",
+          "label": "USD",
+          "liquidity_usd": 56745973.464469,
+          "share_pct": 2.3541482042569655,
+          "buy_liquidity_usd": 5802866.282894768,
+          "sell_liquidity_usd": 50943107.18157423,
+          "ad_count": 1130,
+          "n_makers": 696
+        },
+        {
+          "key": "PLN",
+          "label": "PLN",
+          "liquidity_usd": 55639652.081101865,
+          "share_pct": 2.3082516526784542,
+          "buy_liquidity_usd": 95936.26349913998,
+          "sell_liquidity_usd": 55543715.817602724,
+          "ad_count": 70,
+          "n_makers": 50
+        },
+        {
+          "key": "BHD",
+          "label": "BHD",
+          "liquidity_usd": 54759782.694191,
+          "share_pct": 2.27174962776432,
+          "buy_liquidity_usd": 58299.630000000005,
+          "sell_liquidity_usd": 54701483.064191,
+          "ad_count": 23,
+          "n_makers": 20
+        },
+        {
+          "key": "KHR",
+          "label": "KHR",
+          "liquidity_usd": 48874090.981959544,
+          "share_pct": 2.0275774032128195,
+          "buy_liquidity_usd": 372137.39,
+          "sell_liquidity_usd": 48501953.59195954,
+          "ad_count": 35,
+          "n_makers": 18
+        },
+        {
+          "key": "OMR",
+          "label": "OMR",
+          "liquidity_usd": 48041130.48317812,
+          "share_pct": 1.99302142782452,
+          "buy_liquidity_usd": 882814.37476939,
+          "sell_liquidity_usd": 47158316.10840873,
+          "ad_count": 86,
+          "n_makers": 68
+        },
+        {
+          "key": "QAR",
+          "label": "QAR",
+          "liquidity_usd": 47968147.8032355,
+          "share_pct": 1.9899936879790427,
+          "buy_liquidity_usd": 308536.11,
+          "sell_liquidity_usd": 47659611.6932355,
+          "ad_count": 68,
+          "n_makers": 56
+        },
+        {
+          "key": "UAH",
+          "label": "UAH",
+          "liquidity_usd": 47637953.59150973,
+          "share_pct": 1.9762953396534655,
+          "buy_liquidity_usd": 130284.5654739,
+          "sell_liquidity_usd": 47507669.02603583,
+          "ad_count": 579,
+          "n_makers": 141
+        },
+        {
+          "key": "AMD",
+          "label": "AMD",
+          "liquidity_usd": 44546055.86178374,
+          "share_pct": 1.848025701407887,
+          "buy_liquidity_usd": 190721.3349393,
+          "sell_liquidity_usd": 44355334.52684444,
+          "ad_count": 72,
+          "n_makers": 50
         },
         {
           "key": "JOD",
           "label": "JOD",
-          "liquidity_usd": 31428380.736114692,
-          "share_pct": 1.5863548259109956,
-          "buy_liquidity_usd": 600685.0147157097,
-          "sell_liquidity_usd": 30827695.721398983,
-          "ad_count": 147,
+          "liquidity_usd": 37862612.74343106,
+          "share_pct": 1.570758176423491,
+          "buy_liquidity_usd": 541874.7825803001,
+          "sell_liquidity_usd": 37320737.96085076,
+          "ad_count": 182,
+          "n_makers": 91
+        },
+        {
+          "key": "XOF",
+          "label": "XOF",
+          "liquidity_usd": 36798629.84176653,
+          "share_pct": 1.5266180677181214,
+          "buy_liquidity_usd": 149039.58000455002,
+          "sell_liquidity_usd": 36649590.26176198,
+          "ad_count": 223,
+          "n_makers": 78
+        },
+        {
+          "key": "MWK",
+          "label": "MWK",
+          "liquidity_usd": 36526844.289999984,
+          "share_pct": 1.5153428453618636,
+          "buy_liquidity_usd": 0,
+          "sell_liquidity_usd": 36526844.289999984,
+          "ad_count": 0,
+          "n_makers": 0
+        },
+        {
+          "key": "CHF",
+          "label": "CHF",
+          "liquidity_usd": 35826494.46108682,
+          "share_pct": 1.4862883205836441,
+          "buy_liquidity_usd": 453999.63000000006,
+          "sell_liquidity_usd": 35372494.831086814,
+          "ad_count": 22,
+          "n_makers": 16
+        },
+        {
+          "key": "CZK",
+          "label": "CZK",
+          "liquidity_usd": 24701356.385113847,
+          "share_pct": 1.0247538323249952,
+          "buy_liquidity_usd": 37856.35672154001,
+          "sell_liquidity_usd": 24663500.028392307,
+          "ad_count": 24,
+          "n_makers": 20
+        },
+        {
+          "key": "COP",
+          "label": "COP",
+          "liquidity_usd": 24439319.929790154,
+          "share_pct": 1.0138830583636254,
+          "buy_liquidity_usd": 330617.46108325996,
+          "sell_liquidity_usd": 24108702.468706895,
+          "ad_count": 256,
+          "n_makers": 93
+        },
+        {
+          "key": "YER",
+          "label": "YER",
+          "liquidity_usd": 23243498.910661228,
+          "share_pct": 0.9642735489495738,
+          "buy_liquidity_usd": 111490.51473427002,
+          "sell_liquidity_usd": 23132008.39592696,
+          "ad_count": 102,
+          "n_makers": 83
+        },
+        {
+          "key": "MXN",
+          "label": "MXN",
+          "liquidity_usd": 21803131.00736721,
+          "share_pct": 0.9045188332227896,
+          "buy_liquidity_usd": 582945.2357888299,
+          "sell_liquidity_usd": 21220185.77157838,
+          "ad_count": 109,
+          "n_makers": 69
+        },
+        {
+          "key": "RON",
+          "label": "RON",
+          "liquidity_usd": 20008287.235797454,
+          "share_pct": 0.8300584268926667,
+          "buy_liquidity_usd": 373689.83999999997,
+          "sell_liquidity_usd": 19634597.395797454,
+          "ad_count": 35,
+          "n_makers": 21
+        },
+        {
+          "key": "XAF",
+          "label": "XAF",
+          "liquidity_usd": 19673379.942172997,
+          "share_pct": 0.8161645529181151,
+          "buy_liquidity_usd": 476696.93434774,
+          "sell_liquidity_usd": 19196683.007825255,
+          "ad_count": 115,
           "n_makers": 81
         },
         {
           "key": "AZN",
           "label": "AZN",
-          "liquidity_usd": 30924292.249805816,
-          "share_pct": 1.5609108423454234,
-          "buy_liquidity_usd": 240940.7741021699,
-          "sell_liquidity_usd": 30683351.475703645,
-          "ad_count": 136,
-          "n_makers": 91
-        },
-        {
-          "key": "CHF",
-          "label": "CHF",
-          "liquidity_usd": 27793939.8437853,
-          "share_pct": 1.4029055767293546,
-          "buy_liquidity_usd": 438076.54,
-          "sell_liquidity_usd": 27355863.3037853,
-          "ad_count": 19,
-          "n_makers": 14
-        },
-        {
-          "key": "YER",
-          "label": "YER",
-          "liquidity_usd": 26856894.270611253,
-          "share_pct": 1.3556079835258,
-          "buy_liquidity_usd": 98143.05075941,
-          "sell_liquidity_usd": 26758751.219851844,
-          "ad_count": 72,
-          "n_makers": 59
-        },
-        {
-          "key": "CZK",
-          "label": "CZK",
-          "liquidity_usd": 23974200.51572675,
-          "share_pct": 1.2101033459155757,
-          "buy_liquidity_usd": 26373.980764780004,
-          "sell_liquidity_usd": 23947826.53496197,
-          "ad_count": 17,
-          "n_makers": 14
-        },
-        {
-          "key": "MAD",
-          "label": "MAD",
-          "liquidity_usd": 22064738.33079312,
-          "share_pct": 1.1137227981107929,
-          "buy_liquidity_usd": 191776.98667202995,
-          "sell_liquidity_usd": 21872961.34412109,
-          "ad_count": 163,
-          "n_makers": 98
-        },
-        {
-          "key": "MXN",
-          "label": "MXN",
-          "liquidity_usd": 21963685.22544035,
-          "share_pct": 1.1086221191195444,
-          "buy_liquidity_usd": 502550.02197531,
-          "sell_liquidity_usd": 21461135.20346504,
-          "ad_count": 83,
-          "n_makers": 52
-        },
-        {
-          "key": "KZT",
-          "label": "KZT",
-          "liquidity_usd": 21405818.182516634,
-          "share_pct": 1.0804636504033436,
-          "buy_liquidity_usd": 332276.68251663994,
-          "sell_liquidity_usd": 21073541.499999996,
-          "ad_count": 159,
-          "n_makers": 85
-        },
-        {
-          "key": "EGP",
-          "label": "EGP",
-          "liquidity_usd": 19443463.848798342,
-          "share_pct": 0.9814133590892831,
-          "buy_liquidity_usd": 241923.4850545,
-          "sell_liquidity_usd": 19201540.36374384,
-          "ad_count": 192,
-          "n_makers": 106
-        },
-        {
-          "key": "QAR",
-          "label": "QAR",
-          "liquidity_usd": 19322312.40323551,
-          "share_pct": 0.9752982117023276,
-          "buy_liquidity_usd": 249187.41000000003,
-          "sell_liquidity_usd": 19073124.99323551,
-          "ad_count": 57,
-          "n_makers": 48
-        },
-        {
-          "key": "UGX",
-          "label": "UGX",
-          "liquidity_usd": 19227994.22101409,
-          "share_pct": 0.9705374795222516,
-          "buy_liquidity_usd": 156386.32157878004,
-          "sell_liquidity_usd": 19071607.89943531,
-          "ad_count": 116,
-          "n_makers": 71
-        },
-        {
-          "key": "LKR",
-          "label": "LKR",
-          "liquidity_usd": 19097845.76959293,
-          "share_pct": 0.9639682061724618,
-          "buy_liquidity_usd": 146480.65301647998,
-          "sell_liquidity_usd": 18951365.116576448,
-          "ad_count": 127,
-          "n_makers": 70
-        },
-        {
-          "key": "ARS",
-          "label": "ARS",
-          "liquidity_usd": 17646788.372574396,
-          "share_pct": 0.8907257466336838,
-          "buy_liquidity_usd": 319410.70780470996,
-          "sell_liquidity_usd": 17327377.664769687,
-          "ad_count": 90,
-          "n_makers": 50
+          "liquidity_usd": 19081484.141661834,
+          "share_pct": 0.7916093228143781,
+          "buy_liquidity_usd": 141203.91410217,
+          "sell_liquidity_usd": 18940280.227559663,
+          "ad_count": 131,
+          "n_makers": 93
         },
         {
           "key": "BDT",
           "label": "BDT",
-          "liquidity_usd": 15691779.422210628,
-          "share_pct": 0.7920462152525148,
-          "buy_liquidity_usd": 91512.11926424,
-          "sell_liquidity_usd": 15600267.302946389,
-          "ad_count": 353,
+          "liquidity_usd": 17238305.332326677,
+          "share_pct": 0.71514370209791,
+          "buy_liquidity_usd": 126174.11525171006,
+          "sell_liquidity_usd": 17112131.217074968,
+          "ad_count": 365,
           "n_makers": 103
         },
         {
-          "key": "LBP",
-          "label": "LBP",
-          "liquidity_usd": 15177811.6298904,
-          "share_pct": 0.766103571418717,
-          "buy_liquidity_usd": 54735.232872949986,
-          "sell_liquidity_usd": 15123076.397017451,
-          "ad_count": 39,
-          "n_makers": 13
+          "key": "EGP",
+          "label": "EGP",
+          "liquidity_usd": 16605675.676166631,
+          "share_pct": 0.6888985982062411,
+          "buy_liquidity_usd": 321437.3871925699,
+          "sell_liquidity_usd": 16284238.288974062,
+          "ad_count": 231,
+          "n_makers": 107
         },
         {
-          "key": "SDG",
-          "label": "SDG",
-          "liquidity_usd": 14530036.573905049,
-          "share_pct": 0.733406974836307,
-          "buy_liquidity_usd": 40538.23999999999,
-          "sell_liquidity_usd": 14489498.333905049,
-          "ad_count": 65,
-          "n_makers": 58
-        },
-        {
-          "key": "IQD",
-          "label": "IQD",
-          "liquidity_usd": 14171737.665179094,
-          "share_pct": 0.7153217541006769,
-          "buy_liquidity_usd": 327514.1821672,
-          "sell_liquidity_usd": 13844223.483011894,
-          "ad_count": 127,
-          "n_makers": 86
-        },
-        {
-          "key": "SEK",
-          "label": "SEK",
-          "liquidity_usd": 13597281.70916979,
-          "share_pct": 0.6863259561389479,
-          "buy_liquidity_usd": 55656.95,
-          "sell_liquidity_usd": 13541624.75916979,
-          "ad_count": 5,
-          "n_makers": 3
+          "key": "PKR",
+          "label": "PKR",
+          "liquidity_usd": 16547120.869507309,
+          "share_pct": 0.6864694092341994,
+          "buy_liquidity_usd": 297431.33872053993,
+          "sell_liquidity_usd": 16249689.53078677,
+          "ad_count": 580,
+          "n_makers": 111
         },
         {
           "key": "KGS",
           "label": "KGS",
-          "liquidity_usd": 13380986.333093118,
-          "share_pct": 0.6754083967348397,
-          "buy_liquidity_usd": 255298.98374809008,
-          "sell_liquidity_usd": 13125687.349345028,
+          "liquidity_usd": 15606035.553093119,
+          "share_pct": 0.6474277967209124,
+          "buy_liquidity_usd": 266232.76374809,
+          "sell_liquidity_usd": 15339802.789345028,
           "ad_count": 77,
-          "n_makers": 67
+          "n_makers": 66
         },
         {
-          "key": "GNF",
-          "label": "GNF",
-          "liquidity_usd": 12649128.918179173,
-          "share_pct": 0.638467723533265,
-          "buy_liquidity_usd": 294082.06000000006,
-          "sell_liquidity_usd": 12355046.858179173,
-          "ad_count": 26,
-          "n_makers": 23
+          "key": "INR",
+          "label": "INR",
+          "liquidity_usd": 15530660.18582767,
+          "share_pct": 0.6443007944922121,
+          "buy_liquidity_usd": 453068.25737116,
+          "sell_liquidity_usd": 15077591.928456511,
+          "ad_count": 1011,
+          "n_makers": 133
         },
         {
-          "key": "AFN",
-          "label": "AFN",
-          "liquidity_usd": 10431040.26,
-          "share_pct": 0.5265091827243957,
-          "buy_liquidity_usd": 15191,
-          "sell_liquidity_usd": 10415849.26,
-          "ad_count": 15,
+          "key": "LBP",
+          "label": "LBP",
+          "liquidity_usd": 15459157.026697189,
+          "share_pct": 0.641334433649515,
+          "buy_liquidity_usd": 92715.64650679001,
+          "sell_liquidity_usd": 15366441.380190399,
+          "ad_count": 49,
           "n_makers": 15
         },
         {
-          "key": "BYN",
-          "label": "BYN",
-          "liquidity_usd": 10299017.946845291,
-          "share_pct": 0.5198453257678634,
-          "buy_liquidity_usd": 6784.93684529,
-          "sell_liquidity_usd": 10292233.010000002,
-          "ad_count": 16,
-          "n_makers": 16
-        },
-        {
-          "key": "KES",
-          "label": "KES",
-          "liquidity_usd": 10122868.20381137,
-          "share_pct": 0.5109541265269256,
-          "buy_liquidity_usd": 266616.64128881006,
-          "sell_liquidity_usd": 9856251.56252256,
-          "ad_count": 103,
-          "n_makers": 76
-        },
-        {
-          "key": "PLN",
-          "label": "PLN",
-          "liquidity_usd": 9951720.68004887,
-          "share_pct": 0.5023154154669132,
-          "buy_liquidity_usd": 75711.45797711,
-          "sell_liquidity_usd": 9876009.22207176,
-          "ad_count": 47,
-          "n_makers": 32
-        },
-        {
-          "key": "GMD",
-          "label": "GMD",
-          "liquidity_usd": 9434861.750389623,
-          "share_pct": 0.47622684080363253,
-          "buy_liquidity_usd": 10325.21,
-          "sell_liquidity_usd": 9424536.540389622,
-          "ad_count": 10,
-          "n_makers": 10
-        },
-        {
-          "key": "RWF",
-          "label": "RWF",
-          "liquidity_usd": 8737191.71910979,
-          "share_pct": 0.4410117837408149,
-          "buy_liquidity_usd": 67668.74979439001,
-          "sell_liquidity_usd": 8669522.9693154,
-          "ad_count": 41,
-          "n_makers": 31
-        },
-        {
-          "key": "LAK",
-          "label": "LAK",
-          "liquidity_usd": 8690290.64,
-          "share_pct": 0.43864444086652066,
-          "buy_liquidity_usd": 388963.25000000006,
-          "sell_liquidity_usd": 8301327.390000001,
-          "ad_count": 28,
-          "n_makers": 12
+          "key": "ZAR",
+          "label": "ZAR",
+          "liquidity_usd": 14429876.453865888,
+          "share_pct": 0.5986339764316196,
+          "buy_liquidity_usd": 279581.5,
+          "sell_liquidity_usd": 14150294.953865888,
+          "ad_count": 34,
+          "n_makers": 23
         },
         {
           "key": "PEN",
           "label": "PEN",
-          "liquidity_usd": 8571472.69489642,
-          "share_pct": 0.43264707745787073,
-          "buy_liquidity_usd": 527540.6517234496,
-          "sell_liquidity_usd": 8043932.04317297,
-          "ad_count": 84,
-          "n_makers": 58
+          "liquidity_usd": 13684038.675541302,
+          "share_pct": 0.5676923508093328,
+          "buy_liquidity_usd": 631934.6771656903,
+          "sell_liquidity_usd": 13052103.998375611,
+          "ad_count": 154,
+          "n_makers": 90
         },
         {
-          "key": "BIF",
-          "label": "BIF",
-          "liquidity_usd": 8422194.409999998,
-          "share_pct": 0.42511222131502663,
-          "buy_liquidity_usd": 69687.05,
-          "sell_liquidity_usd": 8352507.3599999985,
-          "ad_count": 52,
-          "n_makers": 50
+          "key": "SEK",
+          "label": "SEK",
+          "liquidity_usd": 13670812.54916979,
+          "share_pct": 0.5671436552853011,
+          "buy_liquidity_usd": 55656.95,
+          "sell_liquidity_usd": 13615155.59916979,
+          "ad_count": 5,
+          "n_makers": 3
         },
         {
-          "key": "VES",
-          "label": "VES",
-          "liquidity_usd": 8344778.111790551,
-          "share_pct": 0.4212046156607653,
-          "buy_liquidity_usd": 3482247.9922712,
-          "sell_liquidity_usd": 4862530.119519351,
-          "ad_count": 393,
-          "n_makers": 96
+          "key": "UGX",
+          "label": "UGX",
+          "liquidity_usd": 13441895.98101409,
+          "share_pct": 0.5576468840617739,
+          "buy_liquidity_usd": 141878.95157878,
+          "sell_liquidity_usd": 13300017.02943531,
+          "ad_count": 116,
+          "n_makers": 72
         },
         {
-          "key": "CDF",
-          "label": "CDF",
-          "liquidity_usd": 8107563.261765221,
-          "share_pct": 0.40923114094455065,
-          "buy_liquidity_usd": 5258.64,
-          "sell_liquidity_usd": 8102304.6217652215,
-          "ad_count": 24,
-          "n_makers": 24
+          "key": "GNF",
+          "label": "GNF",
+          "liquidity_usd": 12555422.908179173,
+          "share_pct": 0.520870900408182,
+          "buy_liquidity_usd": 214511.75000000006,
+          "sell_liquidity_usd": 12340911.158179173,
+          "ad_count": 31,
+          "n_makers": 28
+        },
+        {
+          "key": "LKR",
+          "label": "LKR",
+          "liquidity_usd": 12308582.292256987,
+          "share_pct": 0.5106305369562315,
+          "buy_liquidity_usd": 150731.62158105,
+          "sell_liquidity_usd": 12157850.670675937,
+          "ad_count": 122,
+          "n_makers": 73
+        },
+        {
+          "key": "GMD",
+          "label": "GMD",
+          "liquidity_usd": 11142697.831811527,
+          "share_pct": 0.4622629675700559,
+          "buy_liquidity_usd": 46872.94,
+          "sell_liquidity_usd": 11095824.891811527,
+          "ad_count": 14,
+          "n_makers": 13
+        },
+        {
+          "key": "BYN",
+          "label": "BYN",
+          "liquidity_usd": 10445444.116845291,
+          "share_pct": 0.4333368873429358,
+          "buy_liquidity_usd": 6172.16684529,
+          "sell_liquidity_usd": 10439271.950000001,
+          "ad_count": 15,
+          "n_makers": 15
+        },
+        {
+          "key": "AFN",
+          "label": "AFN",
+          "liquidity_usd": 10416634.65,
+          "share_pct": 0.4321417055441442,
+          "buy_liquidity_usd": 11520.28,
+          "sell_liquidity_usd": 10405114.370000001,
+          "ad_count": 15,
+          "n_makers": 15
+        },
+        {
+          "key": "MAD",
+          "label": "MAD",
+          "liquidity_usd": 10045222.44979987,
+          "share_pct": 0.4167333988263515,
+          "buy_liquidity_usd": 149517.57247106003,
+          "sell_liquidity_usd": 9895704.87732881,
+          "ad_count": 262,
+          "n_makers": 112
+        },
+        {
+          "key": "BOB",
+          "label": "BOB",
+          "liquidity_usd": 10013780.39394347,
+          "share_pct": 0.41542900214737244,
+          "buy_liquidity_usd": 572071.8037158998,
+          "sell_liquidity_usd": 9441708.59022757,
+          "ad_count": 136,
+          "n_makers": 69
+        },
+        {
+          "key": "KES",
+          "label": "KES",
+          "liquidity_usd": 9498515.1899313,
+          "share_pct": 0.39405284837496657,
+          "buy_liquidity_usd": 138180.08259745,
+          "sell_liquidity_usd": 9360335.10733385,
+          "ad_count": 83,
+          "n_makers": 62
+        },
+        {
+          "key": "LAK",
+          "label": "LAK",
+          "liquidity_usd": 8917918.34,
+          "share_pct": 0.3699663634983112,
+          "buy_liquidity_usd": 530391.39,
+          "sell_liquidity_usd": 8387526.95,
+          "ad_count": 37,
+          "n_makers": 16
+        },
+        {
+          "key": "RWF",
+          "label": "RWF",
+          "liquidity_usd": 8785987.949109789,
+          "share_pct": 0.3644931347590848,
+          "buy_liquidity_usd": 81787.56979439,
+          "sell_liquidity_usd": 8704200.379315399,
+          "ad_count": 41,
+          "n_makers": 30
+        },
+        {
+          "key": "IQD",
+          "label": "IQD",
+          "liquidity_usd": 8554392.0331345,
+          "share_pct": 0.35488520883200814,
+          "buy_liquidity_usd": 292198.56475448003,
+          "sell_liquidity_usd": 8262193.468380019,
+          "ad_count": 119,
+          "n_makers": 86
         },
         {
           "key": "CAD",
           "label": "CAD",
-          "liquidity_usd": 7738565.519374991,
-          "share_pct": 0.39060589409184343,
-          "buy_liquidity_usd": 118343.88,
-          "sell_liquidity_usd": 7620221.639374991,
-          "ad_count": 16,
-          "n_makers": 13
-        },
-        {
-          "key": "LRD",
-          "label": "LRD",
-          "liquidity_usd": 6751339.38,
-          "share_pct": 0.3407754251404671,
-          "buy_liquidity_usd": 19317.390000000003,
-          "sell_liquidity_usd": 6732021.99,
-          "ad_count": 8,
-          "n_makers": 6
+          "liquidity_usd": 7850377.119374991,
+          "share_pct": 0.32567863532887126,
+          "buy_liquidity_usd": 165645.12000000005,
+          "sell_liquidity_usd": 7684731.999374991,
+          "ad_count": 21,
+          "n_makers": 16
         },
         {
           "key": "DZD",
           "label": "DZD",
-          "liquidity_usd": 6541508.05579199,
-          "share_pct": 0.33018414025755966,
-          "buy_liquidity_usd": 52606.965410969984,
-          "sell_liquidity_usd": 6488901.09038102,
-          "ad_count": 85,
+          "liquidity_usd": 7401068.087532011,
+          "share_pct": 0.3070387215888791,
+          "buy_liquidity_usd": 46633.51579458999,
+          "sell_liquidity_usd": 7354434.571737421,
+          "ad_count": 88,
           "n_makers": 77
+        },
+        {
+          "key": "ZMW",
+          "label": "ZMW",
+          "liquidity_usd": 7343879.83052404,
+          "share_pct": 0.30466622492840334,
+          "buy_liquidity_usd": 80162.17,
+          "sell_liquidity_usd": 7263717.66052404,
+          "ad_count": 51,
+          "n_makers": 35
+        },
+        {
+          "key": "CDF",
+          "label": "CDF",
+          "liquidity_usd": 6883442.301765221,
+          "share_pct": 0.2855646373562245,
+          "buy_liquidity_usd": 3031.35,
+          "sell_liquidity_usd": 6880410.951765222,
+          "ad_count": 20,
+          "n_makers": 20
+        },
+        {
+          "key": "LRD",
+          "label": "LRD",
+          "liquidity_usd": 6737289.799999999,
+          "share_pct": 0.2795013939475324,
+          "buy_liquidity_usd": 11212.66,
+          "sell_liquidity_usd": 6726077.139999999,
+          "ad_count": 6,
+          "n_makers": 6
+        },
+        {
+          "key": "BIF",
+          "label": "BIF",
+          "liquidity_usd": 6480961.12,
+          "share_pct": 0.2688674112192355,
+          "buy_liquidity_usd": 34158.79,
+          "sell_liquidity_usd": 6446802.33,
+          "ad_count": 53,
+          "n_makers": 52
         },
         {
           "key": "AUD",
           "label": "AUD",
-          "liquidity_usd": 6426152.29937936,
-          "share_pct": 0.3243615316281717,
-          "buy_liquidity_usd": 165352.43324004998,
-          "sell_liquidity_usd": 6260799.8661393095,
-          "ad_count": 14,
-          "n_makers": 9
+          "liquidity_usd": 6426661.6093793595,
+          "share_pct": 0.266614756315013,
+          "buy_liquidity_usd": 188545.83324005,
+          "sell_liquidity_usd": 6238115.77613931,
+          "ad_count": 17,
+          "n_makers": 12
         },
         {
-          "key": "COP",
-          "label": "COP",
-          "liquidity_usd": 5684141.64741043,
-          "share_pct": 0.2869083714252451,
-          "buy_liquidity_usd": 379889.03094211,
-          "sell_liquidity_usd": 5304252.61646832,
-          "ad_count": 116,
-          "n_makers": 80
+          "key": "SDG",
+          "label": "SDG",
+          "liquidity_usd": 6139030.20710394,
+          "share_pct": 0.2546821572632306,
+          "buy_liquidity_usd": 32202.96,
+          "sell_liquidity_usd": 6106827.24710394,
+          "ad_count": 62,
+          "n_makers": 55
         },
         {
           "key": "MZN",
           "label": "MZN",
-          "liquidity_usd": 5231877.541742171,
-          "share_pct": 0.2640802355235844,
-          "buy_liquidity_usd": 434424.5300000001,
-          "sell_liquidity_usd": 4797453.011742171,
-          "ad_count": 65,
-          "n_makers": 50
+          "liquidity_usd": 5280831.89174217,
+          "share_pct": 0.21907917259912452,
+          "buy_liquidity_usd": 423816.9900000001,
+          "sell_liquidity_usd": 4857014.90174217,
+          "ad_count": 67,
+          "n_makers": 48
         },
         {
           "key": "TND",
           "label": "TND",
-          "liquidity_usd": 5176026.894441769,
-          "share_pct": 0.26126116111376485,
-          "buy_liquidity_usd": 27246.840000000004,
-          "sell_liquidity_usd": 5148780.05444177,
-          "ad_count": 57,
-          "n_makers": 54
+          "liquidity_usd": 4908754.95533617,
+          "share_pct": 0.20364328881374774,
+          "buy_liquidity_usd": 41471.080000000016,
+          "sell_liquidity_usd": 4867283.87533617,
+          "ad_count": 86,
+          "n_makers": 82
         },
         {
-          "key": "RON",
-          "label": "RON",
-          "liquidity_usd": 3949800.3870078507,
-          "share_pct": 0.19936709300822936,
-          "buy_liquidity_usd": 481923.30999999994,
-          "sell_liquidity_usd": 3467877.0770078506,
+          "key": "CLP",
+          "label": "CLP",
+          "liquidity_usd": 4712843.68006939,
+          "share_pct": 0.19551576630059955,
+          "buy_liquidity_usd": 700962.1848384601,
+          "sell_liquidity_usd": 4011881.49523093,
+          "ad_count": 129,
+          "n_makers": 77
+        },
+        {
+          "key": "RSD",
+          "label": "RSD",
+          "liquidity_usd": 4374056.43858579,
+          "share_pct": 0.18146092985192763,
+          "buy_liquidity_usd": 110853.98713718001,
+          "sell_liquidity_usd": 4263202.45144861,
           "ad_count": 44,
-          "n_makers": 23
+          "n_makers": 34
         },
         {
           "key": "SOS",
           "label": "SOS",
-          "liquidity_usd": 3920880.32,
-          "share_pct": 0.19790734590102782,
-          "buy_liquidity_usd": 1250.32,
+          "liquidity_usd": 3922227.75,
+          "share_pct": 0.16271648630947919,
+          "buy_liquidity_usd": 2597.75,
           "sell_liquidity_usd": 3919630,
           "ad_count": 1,
           "n_makers": 1
@@ -3603,308 +3690,248 @@
         {
           "key": "MOP",
           "label": "MOP",
-          "liquidity_usd": 3841104.2200000007,
-          "share_pct": 0.1938806287026475,
-          "buy_liquidity_usd": 203200.62,
-          "sell_liquidity_usd": 3637903.6000000006,
-          "ad_count": 33,
-          "n_makers": 25
-        },
-        {
-          "key": "AED",
-          "label": "AED",
-          "liquidity_usd": 3490447.95989392,
-          "share_pct": 0.17618117243330264,
-          "buy_liquidity_usd": 3490447.95989392,
-          "sell_liquidity_usd": 0,
-          "ad_count": 139,
-          "n_makers": 70
-        },
-        {
-          "key": "TZS",
-          "label": "TZS",
-          "liquidity_usd": 3387248.79647545,
-          "share_pct": 0.17097217066215042,
-          "buy_liquidity_usd": 149260.34797251003,
-          "sell_liquidity_usd": 3237988.44850294,
-          "ad_count": 58,
-          "n_makers": 37
-        },
-        {
-          "key": "BOB",
-          "label": "BOB",
-          "liquidity_usd": 3328077.7413495705,
-          "share_pct": 0.16798549789522288,
-          "buy_liquidity_usd": 674691.1718028301,
-          "sell_liquidity_usd": 2653386.5695467405,
-          "ad_count": 69,
-          "n_makers": 51
-        },
-        {
-          "key": "ZAR",
-          "label": "ZAR",
-          "liquidity_usd": 3289683.24360057,
-          "share_pct": 0.1660475266932078,
-          "buy_liquidity_usd": 260792.96000000005,
-          "sell_liquidity_usd": 3028890.28360057,
-          "ad_count": 33,
-          "n_makers": 23
+          "liquidity_usd": 3698525.3100000005,
+          "share_pct": 0.15343602700528478,
+          "buy_liquidity_usd": 128063.24,
+          "sell_liquidity_usd": 3570462.0700000003,
+          "ad_count": 27,
+          "n_makers": 21
         },
         {
           "key": "HUF",
           "label": "HUF",
-          "liquidity_usd": 2522538.6808960596,
-          "share_pct": 0.12732572650134316,
+          "liquidity_usd": 2600430.29089606,
+          "share_pct": 0.10788075216370178,
           "buy_liquidity_usd": 201.04,
-          "sell_liquidity_usd": 2522337.6408960596,
+          "sell_liquidity_usd": 2600229.25089606,
           "ad_count": 1,
           "n_makers": 1
-        },
-        {
-          "key": "PKR",
-          "label": "PKR",
-          "liquidity_usd": 1673709.668131,
-          "share_pct": 0.08448088469803032,
-          "buy_liquidity_usd": 245224.17813099996,
-          "sell_liquidity_usd": 1428485.49,
-          "ad_count": 578,
-          "n_makers": 108
-        },
-        {
-          "key": "NPR",
-          "label": "NPR",
-          "liquidity_usd": 1633148.3599999996,
-          "share_pct": 0.08243354323812062,
-          "buy_liquidity_usd": 7435.199999999998,
-          "sell_liquidity_usd": 1625713.1599999997,
-          "ad_count": 22,
-          "n_makers": 22
-        },
-        {
-          "key": "NOK",
-          "label": "NOK",
-          "liquidity_usd": 1553215.08838225,
-          "share_pct": 0.07839889276578618,
-          "buy_liquidity_usd": 47233.93618026,
-          "sell_liquidity_usd": 1505981.15220199,
-          "ad_count": 5,
-          "n_makers": 4
-        },
-        {
-          "key": "CLP",
-          "label": "CLP",
-          "liquidity_usd": 1443731.14673994,
-          "share_pct": 0.07287266535234332,
-          "buy_liquidity_usd": 249996.58287474007,
-          "sell_liquidity_usd": 1193734.5638652,
-          "ad_count": 52,
-          "n_makers": 37
-        },
-        {
-          "key": "MGA",
-          "label": "MGA",
-          "liquidity_usd": 1380671.28004892,
-          "share_pct": 0.06968970391737345,
-          "buy_liquidity_usd": 74798.05999999998,
-          "sell_liquidity_usd": 1305873.22004892,
-          "ad_count": 43,
-          "n_makers": 35
-        },
-        {
-          "key": "DOP",
-          "label": "DOP",
-          "liquidity_usd": 1010562.79877315,
-          "share_pct": 0.05100839226113092,
-          "buy_liquidity_usd": 67047.32999999999,
-          "sell_liquidity_usd": 943515.46877315,
-          "ad_count": 41,
-          "n_makers": 36
-        },
-        {
-          "key": "MNT",
-          "label": "MNT",
-          "liquidity_usd": 1008869.8099999999,
-          "share_pct": 0.05092293825912395,
-          "buy_liquidity_usd": 219951.1,
-          "sell_liquidity_usd": 788918.71,
-          "ad_count": 17,
-          "n_makers": 15
         },
         {
           "key": "PAB",
           "label": "PAB",
-          "liquidity_usd": 991622.2346708099,
-          "share_pct": 0.050052362883686835,
-          "buy_liquidity_usd": 140325.61370453003,
-          "sell_liquidity_usd": 851296.6209662799,
-          "ad_count": 41,
-          "n_makers": 26
+          "liquidity_usd": 1927560.96976345,
+          "share_pct": 0.07996627634568157,
+          "buy_liquidity_usd": 349494.9374321,
+          "sell_liquidity_usd": 1578066.03233135,
+          "ad_count": 83,
+          "n_makers": 49
         },
         {
-          "key": "INR",
-          "label": "INR",
-          "liquidity_usd": 855560.5930321298,
-          "share_pct": 0.043184619882633446,
-          "buy_liquidity_usd": 467666.7930321298,
-          "sell_liquidity_usd": 387893.8,
-          "ad_count": 989,
-          "n_makers": 130
+          "key": "NPR",
+          "label": "NPR",
+          "liquidity_usd": 1908335.2599999998,
+          "share_pct": 0.07916868371748334,
+          "buy_liquidity_usd": 4660.919999999999,
+          "sell_liquidity_usd": 1903674.3399999999,
+          "ad_count": 15,
+          "n_makers": 15
         },
         {
-          "key": "JPY",
-          "label": "JPY",
-          "liquidity_usd": 594986.74,
-          "share_pct": 0.030032094057822426,
-          "buy_liquidity_usd": 17746.199999999993,
-          "sell_liquidity_usd": 577240.54,
-          "ad_count": 14,
-          "n_makers": 14
+          "key": "NOK",
+          "label": "NOK",
+          "liquidity_usd": 1601378.48838225,
+          "share_pct": 0.06643435758699756,
+          "buy_liquidity_usd": 47233.93618026,
+          "sell_liquidity_usd": 1554144.55220199,
+          "ad_count": 5,
+          "n_makers": 4
         },
         {
-          "key": "ERN",
-          "label": "ERN",
-          "liquidity_usd": 591233.3,
-          "share_pct": 0.02984263830100944,
-          "buy_liquidity_usd": 100,
-          "sell_liquidity_usd": 591133.3,
-          "ad_count": 1,
-          "n_makers": 1
+          "key": "DOP",
+          "label": "DOP",
+          "liquidity_usd": 1588541.7759810097,
+          "share_pct": 0.06590181718627881,
+          "buy_liquidity_usd": 257789.7473746399,
+          "sell_liquidity_usd": 1330752.0286063699,
+          "ad_count": 92,
+          "n_makers": 69
         },
         {
-          "key": "UYU",
-          "label": "UYU",
-          "liquidity_usd": 576634.5093475,
-          "share_pct": 0.029105760948068195,
-          "buy_liquidity_usd": 278949.96898007,
-          "sell_liquidity_usd": 297684.54036742996,
-          "ad_count": 22,
-          "n_makers": 13
+          "key": "VES",
+          "label": "VES",
+          "liquidity_usd": 1472933.5044535398,
+          "share_pct": 0.06110572350424771,
+          "buy_liquidity_usd": 745192.0044535396,
+          "sell_liquidity_usd": 727741.5000000003,
+          "ad_count": 1102,
+          "n_makers": 126
+        },
+        {
+          "key": "MGA",
+          "label": "MGA",
+          "liquidity_usd": 1187878.0284379402,
+          "share_pct": 0.049279988636981416,
+          "buy_liquidity_usd": 63735.560000000005,
+          "sell_liquidity_usd": 1124142.46843794,
+          "ad_count": 40,
+          "n_makers": 31
+        },
+        {
+          "key": "MNT",
+          "label": "MNT",
+          "liquidity_usd": 917426.07,
+          "share_pct": 0.03806009137514115,
+          "buy_liquidity_usd": 130674.64,
+          "sell_liquidity_usd": 786751.4299999999,
+          "ad_count": 17,
+          "n_makers": 15
+        },
+        {
+          "key": "TZS",
+          "label": "TZS",
+          "liquidity_usd": 692196.8087124301,
+          "share_pct": 0.028716290773354837,
+          "buy_liquidity_usd": 156590.61660927994,
+          "sell_liquidity_usd": 535606.1921031501,
+          "ad_count": 55,
+          "n_makers": 33
         },
         {
           "key": "CRC",
           "label": "CRC",
-          "liquidity_usd": 502618.1880139601,
-          "share_pct": 0.02536976991723803,
-          "buy_liquidity_usd": 54838.280000000006,
-          "sell_liquidity_usd": 447779.90801396006,
-          "ad_count": 14,
-          "n_makers": 9
+          "liquidity_usd": 611161.32118599,
+          "share_pct": 0.025354474316705178,
+          "buy_liquidity_usd": 182683.23000000004,
+          "sell_liquidity_usd": 428478.09118599,
+          "ad_count": 41,
+          "n_makers": 28
+        },
+        {
+          "key": "JPY",
+          "label": "JPY",
+          "liquidity_usd": 594591.17,
+          "share_pct": 0.024667049477950946,
+          "buy_liquidity_usd": 18106.93,
+          "sell_liquidity_usd": 576484.24,
+          "ad_count": 15,
+          "n_makers": 15
+        },
+        {
+          "key": "ERN",
+          "label": "ERN",
+          "liquidity_usd": 593710.2000000001,
+          "share_pct": 0.024630501793297996,
+          "buy_liquidity_usd": 171.49,
+          "sell_liquidity_usd": 593538.7100000001,
+          "ad_count": 2,
+          "n_makers": 2
         },
         {
           "key": "PYG",
           "label": "PYG",
-          "liquidity_usd": 485489.20169008,
-          "share_pct": 0.02450518034942023,
-          "buy_liquidity_usd": 173614.32665341994,
-          "sell_liquidity_usd": 311874.87503666006,
-          "ad_count": 33,
+          "liquidity_usd": 588074.10756435,
+          "share_pct": 0.02439668437725314,
+          "buy_liquidity_usd": 211172.23693048998,
+          "sell_liquidity_usd": 376901.87063386006,
+          "ad_count": 69,
+          "n_makers": 55
+        },
+        {
+          "key": "UYU",
+          "label": "UYU",
+          "liquidity_usd": 493699.01995911007,
+          "share_pct": 0.02048146485684821,
+          "buy_liquidity_usd": 381757.75898007007,
+          "sell_liquidity_usd": 111941.26097904,
+          "ad_count": 38,
           "n_makers": 23
         },
         {
           "key": "SYP",
           "label": "SYP",
-          "liquidity_usd": 372148.1404049,
-          "share_pct": 0.018784263925081195,
-          "buy_liquidity_usd": 47043.970664329994,
-          "sell_liquidity_usd": 325104.16974057,
-          "ad_count": 46,
-          "n_makers": 45
-        },
-        {
-          "key": "ZMW",
-          "label": "ZMW",
-          "liquidity_usd": 316809.80052404,
-          "share_pct": 0.015991048351393394,
-          "buy_liquidity_usd": 85045.44,
-          "sell_liquidity_usd": 231764.36052403998,
-          "ad_count": 46,
-          "n_makers": 32
-        },
-        {
-          "key": "RSD",
-          "label": "RSD",
-          "liquidity_usd": 271336.63858579,
-          "share_pct": 0.013695779928375907,
-          "buy_liquidity_usd": 108035.29713718001,
-          "sell_liquidity_usd": 163301.34144861,
-          "ad_count": 38,
-          "n_makers": 29
-        },
-        {
-          "key": "HNL",
-          "label": "HNL",
-          "liquidity_usd": 235201.00654443,
-          "share_pct": 0.011871825498223423,
-          "buy_liquidity_usd": 7200.699999999999,
-          "sell_liquidity_usd": 228000.30654443,
-          "ad_count": 10,
-          "n_makers": 10
-        },
-        {
-          "key": "BWP",
-          "label": "BWP",
-          "liquidity_usd": 225809.78773313,
-          "share_pct": 0.011397801544918928,
-          "buy_liquidity_usd": 15370.689999999999,
-          "sell_liquidity_usd": 210439.09773313,
-          "ad_count": 11,
-          "n_makers": 9
+          "liquidity_usd": 395766.27472855,
+          "share_pct": 0.016418653308345414,
+          "buy_liquidity_usd": 68089.96498798,
+          "sell_liquidity_usd": 327676.30974056997,
+          "ad_count": 52,
+          "n_makers": 52
         },
         {
           "key": "HTG",
           "label": "HTG",
-          "liquidity_usd": 213330.33000000002,
-          "share_pct": 0.010767898013905819,
-          "buy_liquidity_usd": 63300.990000000005,
-          "sell_liquidity_usd": 150029.34,
-          "ad_count": 22,
-          "n_makers": 22
+          "liquidity_usd": 345429.73,
+          "share_pct": 0.014330404942046541,
+          "buy_liquidity_usd": 81901.92999999998,
+          "sell_liquidity_usd": 263527.8,
+          "ad_count": 36,
+          "n_makers": 36
         },
         {
           "key": "GTQ",
           "label": "GTQ",
-          "liquidity_usd": 189378.97547432,
-          "share_pct": 0.009558947824650386,
-          "buy_liquidity_usd": 36843.008263469994,
-          "sell_liquidity_usd": 152535.96721085,
-          "ad_count": 27,
-          "n_makers": 22
+          "liquidity_usd": 344112.19547432003,
+          "share_pct": 0.014275746058811097,
+          "buy_liquidity_usd": 92997.54826347,
+          "sell_liquidity_usd": 251114.64721085003,
+          "ad_count": 51,
+          "n_makers": 44
         },
         {
-          "key": "XOF",
-          "label": "XOF",
-          "liquidity_usd": 154206.52625455012,
-          "share_pct": 0.007783610271393127,
-          "buy_liquidity_usd": 154206.52625455012,
+          "key": "ARS",
+          "label": "ARS",
+          "liquidity_usd": 294681.44721760007,
+          "share_pct": 0.012225075321503227,
+          "buy_liquidity_usd": 294681.44721760007,
           "sell_liquidity_usd": 0,
-          "ad_count": 190,
-          "n_makers": 85
+          "ad_count": 251,
+          "n_makers": 110
+        },
+        {
+          "key": "HNL",
+          "label": "HNL",
+          "liquidity_usd": 288364.06201186,
+          "share_pct": 0.011962993976700774,
+          "buy_liquidity_usd": 16158.81,
+          "sell_liquidity_usd": 272205.25201186,
+          "ad_count": 20,
+          "n_makers": 20
         },
         {
           "key": "NIO",
           "label": "NIO",
-          "liquidity_usd": 150694.36791211,
-          "share_pct": 0.007606333262352343,
-          "buy_liquidity_usd": 42415.99,
-          "sell_liquidity_usd": 108278.37791211,
-          "ad_count": 13,
-          "n_makers": 13
+          "liquidity_usd": 282108.64563210995,
+          "share_pct": 0.011703483453958769,
+          "buy_liquidity_usd": 72717.05,
+          "sell_liquidity_usd": 209391.59563210997,
+          "ad_count": 36,
+          "n_makers": 32
+        },
+        {
+          "key": "MDL",
+          "label": "MDL",
+          "liquidity_usd": 275399.82964452,
+          "share_pct": 0.011425163316940339,
+          "buy_liquidity_usd": 13842.650000000001,
+          "sell_liquidity_usd": 261557.17964452,
+          "ad_count": 30,
+          "n_makers": 30
+        },
+        {
+          "key": "BWP",
+          "label": "BWP",
+          "liquidity_usd": 172181.33773313003,
+          "share_pct": 0.007143068702219208,
+          "buy_liquidity_usd": 13631.7,
+          "sell_liquidity_usd": 158549.63773313002,
+          "ad_count": 11,
+          "n_makers": 9
         },
         {
           "key": "LYD",
           "label": "LYD",
-          "liquidity_usd": 127277.83000000002,
-          "share_pct": 0.00642437806603141,
-          "buy_liquidity_usd": 38962.79,
-          "sell_liquidity_usd": 88315.04000000001,
-          "ad_count": 23,
-          "n_makers": 23
+          "liquidity_usd": 126630.36000000002,
+          "share_pct": 0.0052533530821366565,
+          "buy_liquidity_usd": 45103.200000000004,
+          "sell_liquidity_usd": 81527.16,
+          "ad_count": 26,
+          "n_makers": 26
         },
         {
           "key": "TMT",
           "label": "TMT",
           "liquidity_usd": 102661.7,
-          "share_pct": 0.005181873180124903,
+          "share_pct": 0.00425899569512705,
           "buy_liquidity_usd": 0,
           "sell_liquidity_usd": 102661.7,
           "ad_count": 0,
@@ -3914,27 +3941,17 @@
           "key": "NZD",
           "label": "NZD",
           "liquidity_usd": 95354.91999999998,
-          "share_pct": 0.004813061760529541,
+          "share_pct": 0.00395586858379692,
           "buy_liquidity_usd": 11786.9,
           "sell_liquidity_usd": 83568.01999999999,
           "ad_count": 2,
           "n_makers": 2
         },
         {
-          "key": "MDL",
-          "label": "MDL",
-          "liquidity_usd": 85510.12977518,
-          "share_pct": 0.004316143684655574,
-          "buy_liquidity_usd": 8909.859999999999,
-          "sell_liquidity_usd": 76600.26977518,
-          "ad_count": 23,
-          "n_makers": 23
-        },
-        {
           "key": "TTD",
           "label": "TTD",
           "liquidity_usd": 11732.82,
-          "share_pct": 0.0005922168178126122,
+          "share_pct": 0.00048674461723993045,
           "buy_liquidity_usd": 0,
           "sell_liquidity_usd": 11732.82,
           "ad_count": 0,
@@ -3944,7 +3961,7 @@
           "key": "NAD",
           "label": "NAD",
           "liquidity_usd": 10365.9,
-          "share_pct": 0.000523221212953387,
+          "share_pct": 0.00043003694148954763,
           "buy_liquidity_usd": 777.5,
           "sell_liquidity_usd": 9588.4,
           "ad_count": 1,
@@ -3954,7 +3971,7 @@
           "key": "ALL",
           "label": "ALL",
           "liquidity_usd": 3066.05,
-          "share_pct": 0.00015475958671950648,
+          "share_pct": 0.0001271973262769299,
           "buy_liquidity_usd": 0,
           "sell_liquidity_usd": 3066.05,
           "ad_count": 0,
@@ -3963,9 +3980,9 @@
         {
           "key": "JMD",
           "label": "JMD",
-          "liquidity_usd": 897.77,
-          "share_pct": 0.00004531514951457782,
-          "buy_liquidity_usd": 297.77,
+          "liquidity_usd": 860.77,
+          "share_pct": 0.00003570967288184894,
+          "buy_liquidity_usd": 260.77,
           "sell_liquidity_usd": 600,
           "ad_count": 1,
           "n_makers": 1
@@ -3974,20 +3991,20 @@
       "period": "current snapshot"
     },
     "provenance": "api",
-    "last_verified": 1797755629030,
+    "last_verified": 1797778896462,
     "evidence_url": "https://p2p.binance.com/bapi/c2c/v2/friendly/c2c/adv/search",
     "notes": "Per-fiat share of USDT escrow observed in the top-20 BUY ad slice across 93 fiat markets. Snapshot, not a window — Binance doesn't publish historical volume."
   },
   "network_health": {
     "value": {
-      "active_makers": 4278,
-      "active_ads": 11118,
-      "avg_maker_month_finish_rate_pct": 97.16056568489925,
-      "avg_maker_month_order_count": 1039.4331463300607,
-      "merchant_share_pct": 46.02618045815802
+      "active_makers": 5111,
+      "active_ads": 13528,
+      "avg_maker_month_finish_rate_pct": 97.39833692036717,
+      "avg_maker_month_order_count": 1156.7059283897477,
+      "merchant_share_pct": 46.72275484249658
     },
     "provenance": "api",
-    "last_verified": 1797755629030,
+    "last_verified": 1797778896462,
     "evidence_url": "https://p2p.binance.com/bapi/c2c/v2/friendly/c2c/adv/search",
     "notes": "Maker-reputation aggregates across distinct advertisers seen in the top-20 slice of every probed market. Snapshot of currently-posting makers, not a 30d window."
   }
